@@ -10281,5 +10281,57 @@
     "mercari_url": "",
     "added": "2026-11-29T19:26:03+00:00",
     "updated": "2026-11-29T19:26:03+00:00"
+  },
+  {
+    "id": "795",
+    "description": "2024 Topps 89B-19 Adley Rutschman insert",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2024-TOPPS-89B-19-RUTSCHMAN",
+    "ebay_item_id": "880162995946",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:29:34+00:00",
+    "updated": "2026-11-29T19:29:34+00:00"
+  },
+  {
+    "id": "796",
+    "description": "1992 Upper Deck #689 Chris Gwynn",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1992-UD-GWYNN-689",
+    "ebay_item_id": "880162996636",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:29:34+00:00",
+    "updated": "2026-11-29T19:29:34+00:00"
+  },
+  {
+    "id": "797",
+    "description": "1985 Topps #268 Chuck Tanner",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1985-TOPPS-TANNER-268",
+    "ebay_item_id": "880162997260",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:29:34+00:00",
+    "updated": "2026-11-29T19:29:34+00:00"
+  },
+  {
+    "id": "798",
+    "description": "Batman #26 2014 New 52 comic",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-BATMAN-26-2014",
+    "ebay_item_id": "880162997877",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:29:34+00:00",
+    "updated": "2026-11-29T19:29:35+00:00"
   }
 ]
