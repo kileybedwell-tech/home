@@ -10099,5 +10099,31 @@
     "mercari_url": "",
     "added": "2026-11-29T19:11:52+00:00",
     "updated": "2026-11-29T19:11:52+00:00"
+  },
+  {
+    "id": "781",
+    "description": "1997 Collector's Choice #435 Al Martin",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-COLLECTORSCHOICE-MARTIN-435",
+    "ebay_item_id": "880162970880",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:15:13+00:00",
+    "updated": "2026-11-29T19:15:13+00:00"
+  },
+  {
+    "id": "782",
+    "description": "Captain Marvel #7 2019 War of the Realms",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-CAPTAINMARVEL-2019-7",
+    "ebay_item_id": "880162970954",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:15:13+00:00",
+    "updated": "2026-11-29T19:15:13+00:00"
   }
 ]
