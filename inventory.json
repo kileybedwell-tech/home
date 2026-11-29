@@ -10285,15 +10285,15 @@
   {
     "id": "795",
     "description": "2024 Topps 89B-19 Adley Rutschman insert",
-    "status": "ended",
+    "status": "listed",
     "category": "",
-    "sku": "CARD-2024-TOPPS-89B-19-RUTSCHMAN",
-    "ebay_item_id": "880162995946",
+    "sku": "CARD-2024-TOPPS-89B-19-RUTSCHMAN-R",
+    "ebay_item_id": "880163008911",
     "notes": "",
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T19:29:34+00:00",
-    "updated": "2026-11-29T19:31:03+00:00"
+    "updated": "2026-11-29T19:33:05+00:00"
   },
   {
     "id": "796",
@@ -10337,7 +10337,7 @@
   {
     "id": "799",
     "description": "Adley Rutschman 2 card lot (2022 Bowman 40, 2024 Topps 89B-19)",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-LOT-RUTSCHMAN-2",
     "ebay_item_id": "880163005796",
@@ -10345,6 +10345,19 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T19:31:03+00:00",
-    "updated": "2026-11-29T19:31:03+00:00"
+    "updated": "2026-11-29T19:33:05+00:00"
+  },
+  {
+    "id": "800",
+    "description": "2022 Bowman #40 Adley Rutschman",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2022-BOWMAN-40-RUTSCHMAN",
+    "ebay_item_id": "880163008789",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:33:05+00:00",
+    "updated": "2026-11-29T19:33:06+00:00"
   }
 ]
