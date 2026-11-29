@@ -9999,15 +9999,15 @@
   {
     "id": "773",
     "description": "2026 Topps Holiday H173 Aroldis Chapman Holly card",
-    "status": "unlisted",
+    "status": "listed",
     "category": "",
-    "sku": "",
-    "ebay_item_id": "",
+    "sku": "CARD-2026-TOPPS-HOLIDAY-CHAPMAN-H173-HOLLY",
+    "ebay_item_id": "880161216711",
     "notes": "",
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T05:41:50+00:00",
-    "updated": "2026-11-29T05:41:50+00:00"
+    "updated": "2026-11-29T05:42:14+00:00"
   },
   {
     "id": "774",
@@ -10015,11 +10015,11 @@
     "status": "listed",
     "category": "",
     "sku": "COMIC-CAPTAINMARVEL-2019-1",
-    "ebay_item_id": "comic-captain-marvel-2019-1.json'",
+    "ebay_item_id": "880161217481",
     "notes": "",
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T05:41:50+00:00",
-    "updated": "2026-11-29T05:41:51+00:00"
+    "updated": "2026-11-29T05:42:10+00:00"
   }
 ]
