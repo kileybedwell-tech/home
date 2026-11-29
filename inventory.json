@@ -9518,7 +9518,7 @@
   {
     "id": "736",
     "description": "Life of Captain Marvel 4 2018 comic",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-LIFEOFCAPTAINMARVEL-2018-4",
     "ebay_item_id": "880151155698",
@@ -9526,7 +9526,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-25T05:26:45+00:00",
-    "updated": "2026-11-25T05:26:46+00:00"
+    "updated": "2026-11-29T19:21:54+00:00"
   },
   {
     "id": "737",
@@ -10151,5 +10151,57 @@
     "mercari_url": "",
     "added": "2026-11-29T19:18:25+00:00",
     "updated": "2026-11-29T19:18:25+00:00"
+  },
+  {
+    "id": "785",
+    "description": "1997 Topps #75 Jim Edmonds",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-TOPPS-EDMONDS-75",
+    "ebay_item_id": "880162979969",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:21:54+00:00",
+    "updated": "2026-11-29T19:21:54+00:00"
+  },
+  {
+    "id": "786",
+    "description": "1997 Collector's Choice #183 Scott Brosius",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-COLLECTORSCHOICE-BROSIUS-183",
+    "ebay_item_id": "880162980049",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:21:54+00:00",
+    "updated": "2026-11-29T19:21:54+00:00"
+  },
+  {
+    "id": "787",
+    "description": "1990 Topps #668 Joe Oliver",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1990-TOPPS-OLIVER-668",
+    "ebay_item_id": "880162980118",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:21:54+00:00",
+    "updated": "2026-11-29T19:21:54+00:00"
+  },
+  {
+    "id": "788",
+    "description": "Life of Captain Marvel 2018 #2 & #4 lot comic",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-LIFEOFCAPTAINMARVEL-2018-2-4-LOT",
+    "ebay_item_id": "880162980839",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:21:55+00:00",
+    "updated": "2026-11-29T19:21:55+00:00"
   }
 ]
