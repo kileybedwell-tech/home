@@ -3577,7 +3577,7 @@
   {
     "id": "279",
     "description": "1992 Upper Deck Rex Hudler 670",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-1992-UD-HUDLER-670",
     "ebay_item_id": "880051721381",
@@ -3585,7 +3585,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-10-26T02:07:01+00:00",
-    "updated": "2026-10-26T02:10:28+00:00"
+    "updated": "2026-11-29T19:26:02+00:00"
   },
   {
     "id": "280",
@@ -10203,5 +10203,83 @@
     "mercari_url": "",
     "added": "2026-11-29T19:21:55+00:00",
     "updated": "2026-11-29T19:21:55+00:00"
+  },
+  {
+    "id": "789",
+    "description": "1990 Upper Deck #411 Rex Hudler",
+    "status": "ended",
+    "category": "",
+    "sku": "CARD-1990-UD-HUDLER-411",
+    "ebay_item_id": "880162983980",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:26:02+00:00",
+    "updated": "2026-11-29T19:26:02+00:00"
+  },
+  {
+    "id": "790",
+    "description": "1990 Topps Ames All-Stars #4 Dwight Evans",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1990-TOPPS-AMES-EVANS-4",
+    "ebay_item_id": "880162984075",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:26:02+00:00",
+    "updated": "2026-11-29T19:26:02+00:00"
+  },
+  {
+    "id": "791",
+    "description": "2024 Topps #58 Isaiah Campbell RC",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2024-TOPPS-CAMPBELL-58",
+    "ebay_item_id": "880162984150",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:26:03+00:00",
+    "updated": "2026-11-29T19:26:03+00:00"
+  },
+  {
+    "id": "792",
+    "description": "1997 Leaf #260 Carlos Perez",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-LEAF-PEREZ-260",
+    "ebay_item_id": "880162984228",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:26:03+00:00",
+    "updated": "2026-11-29T19:26:03+00:00"
+  },
+  {
+    "id": "793",
+    "description": "Captain Marvel #12 2019 Inhyuk Lee variant",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-CAPTAINMARVEL-2019-12-LEE",
+    "ebay_item_id": "880162984324",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:26:03+00:00",
+    "updated": "2026-11-29T19:26:03+00:00"
+  },
+  {
+    "id": "794",
+    "description": "Rex Hudler 2 card lot (1990 UD 411, 1992 UD 670)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-REX-HUDLER-2",
+    "ebay_item_id": "880162984604",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:26:03+00:00",
+    "updated": "2026-11-29T19:26:03+00:00"
   }
 ]
