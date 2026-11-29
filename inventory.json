@@ -7893,7 +7893,7 @@
   {
     "id": "611",
     "description": "1997 Topps 356 Al Martin card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-1997-TOPPS-MARTIN-356",
     "ebay_item_id": "880141591541",
@@ -7901,7 +7901,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-21T23:56:30+00:00",
-    "updated": "2026-11-21T23:56:33+00:00"
+    "updated": "2026-11-29T19:18:24+00:00"
   },
   {
     "id": "612",
@@ -7932,7 +7932,7 @@
   {
     "id": "614",
     "description": "1993 Topps 623 Al Martin card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-1993-TOPPS-MARTIN-623",
     "ebay_item_id": "880141612822",
@@ -7940,7 +7940,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-22T00:05:12+00:00",
-    "updated": "2026-11-22T00:05:15+00:00"
+    "updated": "2026-11-29T19:18:24+00:00"
   },
   {
     "id": "615",
@@ -10025,7 +10025,7 @@
   {
     "id": "775",
     "description": "Captain Marvel 9 2019 comic",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-CAPTAINMARVEL-2019-9",
     "ebay_item_id": "880161272045",
@@ -10033,7 +10033,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T06:11:40+00:00",
-    "updated": "2026-11-29T06:11:40+00:00"
+    "updated": "2026-11-29T19:18:25+00:00"
   },
   {
     "id": "776",
@@ -10077,7 +10077,7 @@
   {
     "id": "779",
     "description": "Captain Marvel #8 2019 1st Star",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-CAPTAINMARVEL-2019-8",
     "ebay_item_id": "880161415594",
@@ -10085,7 +10085,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T07:03:33+00:00",
-    "updated": "2026-11-29T07:03:40+00:00"
+    "updated": "2026-11-29T19:18:25+00:00"
   },
   {
     "id": "780",
@@ -10103,7 +10103,7 @@
   {
     "id": "781",
     "description": "1997 Collector's Choice #435 Al Martin",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-1997-COLLECTORSCHOICE-MARTIN-435",
     "ebay_item_id": "880162970880",
@@ -10111,12 +10111,12 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T19:15:13+00:00",
-    "updated": "2026-11-29T19:15:13+00:00"
+    "updated": "2026-11-29T19:18:24+00:00"
   },
   {
     "id": "782",
     "description": "Captain Marvel #7 2019 War of the Realms",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-CAPTAINMARVEL-2019-7",
     "ebay_item_id": "880162970954",
@@ -10124,6 +10124,32 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T19:15:13+00:00",
-    "updated": "2026-11-29T19:15:13+00:00"
+    "updated": "2026-11-29T19:18:25+00:00"
+  },
+  {
+    "id": "783",
+    "description": "Al Martin 3 card lot (1993 Topps 623, 1997 Topps 356, 1997 CC 435)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-AL-MARTIN-3",
+    "ebay_item_id": "880162975766",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:18:25+00:00",
+    "updated": "2026-11-29T19:18:25+00:00"
+  },
+  {
+    "id": "784",
+    "description": "Captain Marvel 2019 #7-9 lot comic",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-CAPTAINMARVEL-2019-7-9-LOT",
+    "ebay_item_id": "880162973979",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:18:25+00:00",
+    "updated": "2026-11-29T19:18:25+00:00"
   }
 ]
