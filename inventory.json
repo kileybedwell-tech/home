@@ -10090,7 +10090,7 @@
   {
     "id": "780",
     "description": "1993 Fleer #289 Bernie Williams",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-1993-FLEER-WILLIAMS-289",
     "ebay_item_id": "880162966342",
@@ -10098,7 +10098,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T19:11:52+00:00",
-    "updated": "2026-11-29T19:11:52+00:00"
+    "updated": "2026-11-29T19:37:45+00:00"
   },
   {
     "id": "781",
@@ -10359,5 +10359,96 @@
     "mercari_url": "",
     "added": "2026-11-29T19:33:05+00:00",
     "updated": "2026-11-29T19:33:06+00:00"
+  },
+  {
+    "id": "801",
+    "description": "1990 Topps #429 Tom Kelly",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1990-TOPPS-KELLY-429",
+    "ebay_item_id": "880163013165",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:37:45+00:00",
+    "updated": "2026-11-29T19:37:46+00:00"
+  },
+  {
+    "id": "802",
+    "description": "1997 Collector's Choice #282 Shane Mack",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-CC-MACK-282",
+    "ebay_item_id": "880163013261",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:37:46+00:00",
+    "updated": "2026-11-29T19:37:46+00:00"
+  },
+  {
+    "id": "803",
+    "description": "1993 Fleer #262 Chili Davis",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1993-FLEER-DAVIS-262",
+    "ebay_item_id": "880163013316",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:37:46+00:00",
+    "updated": "2026-11-29T19:37:46+00:00"
+  },
+  {
+    "id": "804",
+    "description": "1997 Topps #340 Ivan Rodriguez",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-TOPPS-RODRIGUEZ-340",
+    "ebay_item_id": "880163013398",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:37:46+00:00",
+    "updated": "2026-11-29T19:37:46+00:00"
+  },
+  {
+    "id": "805",
+    "description": "1997 Topps #320 Tim Salmon",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-TOPPS-SALMON-320",
+    "ebay_item_id": "880163013468",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:37:46+00:00",
+    "updated": "2026-11-29T19:37:47+00:00"
+  },
+  {
+    "id": "806",
+    "description": "Albert Belle 2 card lot (1999 Ultra RBI Kings 5, 1997 Topps 69)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-ALBERT-BELLE-2",
+    "ebay_item_id": "880163013600",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:37:47+00:00",
+    "updated": "2026-11-29T19:37:47+00:00"
+  },
+  {
+    "id": "807",
+    "description": "Bernie Williams 2 card lot (1991 UD 11, 1993 Fleer 289)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-BERNIE-WILLIAMS-2",
+    "ebay_item_id": "880163013663",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-29T19:37:47+00:00",
+    "updated": "2026-11-29T19:37:47+00:00"
   }
 ]
