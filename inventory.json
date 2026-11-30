@@ -9427,7 +9427,7 @@
   {
     "id": "729",
     "description": "2026 Topps Holiday acuna-h200-holly card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-ACUNA-H200-HOLLY",
     "ebay_item_id": "880148616064",
@@ -9435,7 +9435,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-24T06:16:23+00:00",
-    "updated": "2026-11-24T06:16:23+00:00"
+    "updated": "2026-11-30T05:28:58+00:00"
   },
   {
     "id": "730",
@@ -11100,5 +11100,18 @@
     "mercari_url": "",
     "added": "2026-11-30T05:28:02+00:00",
     "updated": "2026-11-30T05:28:02+00:00"
+  },
+  {
+    "id": "858",
+    "description": "2026 Topps Holiday H200 Acuna 2 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-ACUNA-H200-2",
+    "ebay_item_id": "880164297605",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:28:58+00:00",
+    "updated": "2026-11-30T05:28:58+00:00"
   }
 ]
