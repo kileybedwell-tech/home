@@ -11143,7 +11143,7 @@
   {
     "id": "861",
     "description": "The Pact #3 Image 1994",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-THEPACT-3-1994",
     "ebay_item_id": "880164335003",
@@ -11151,7 +11151,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-30T05:56:43+00:00",
-    "updated": "2026-11-30T05:56:44+00:00"
+    "updated": "2026-11-30T06:01:22+00:00"
   },
   {
     "id": "862",
@@ -11178,5 +11178,18 @@
     "mercari_url": "",
     "added": "2026-11-30T06:00:51+00:00",
     "updated": "2026-11-30T06:00:51+00:00"
+  },
+  {
+    "id": "864",
+    "description": "The Pact #2-3 lot Image 1994",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-THEPACT-2-3-LOT-1994",
+    "ebay_item_id": "880164361610",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T06:01:22+00:00",
+    "updated": "2026-11-30T06:01:22+00:00"
   }
 ]
