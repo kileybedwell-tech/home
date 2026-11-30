@@ -8127,7 +8127,7 @@
   {
     "id": "629",
     "description": "2026 Topps Holiday H166 Corbin Carroll card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-CARROLL-H166",
     "ebay_item_id": "880141688039",
@@ -8135,7 +8135,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-22T00:44:29+00:00",
-    "updated": "2026-11-22T00:44:33+00:00"
+    "updated": "2026-11-30T06:24:28+00:00"
   },
   {
     "id": "630",
@@ -8881,7 +8881,7 @@
   {
     "id": "687",
     "description": "2026 Topps Holiday H166 Corbin Carroll Glitter card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-CARROLL-H166-GLITTER",
     "ebay_item_id": "880148445652",
@@ -8889,7 +8889,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-24T04:46:55+00:00",
-    "updated": "2026-11-24T04:46:55+00:00"
+    "updated": "2026-11-30T06:24:29+00:00"
   },
   {
     "id": "688",
@@ -11243,5 +11243,18 @@
     "mercari_url": "",
     "added": "2026-11-30T06:23:47+00:00",
     "updated": "2026-11-30T06:23:47+00:00"
+  },
+  {
+    "id": "869",
+    "description": "2026 Topps Holiday H166 Carroll 3 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-CARROLL-H166-3",
+    "ebay_item_id": "880164397184",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T06:24:29+00:00",
+    "updated": "2026-11-30T06:24:29+00:00"
   }
 ]
