@@ -8348,7 +8348,7 @@
   {
     "id": "646",
     "description": "2026 Topps Holiday H10 Garrett Crochet Santa Bag card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-CROCHET-H10",
     "ebay_item_id": "880145489227",
@@ -8356,7 +8356,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-23T03:58:01+00:00",
-    "updated": "2026-11-23T03:58:06+00:00"
+    "updated": "2026-11-30T06:29:02+00:00"
   },
   {
     "id": "647",
@@ -8946,7 +8946,7 @@
   {
     "id": "692",
     "description": "2026 Topps Holiday H10 Garrett Crochet Holly card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-CROCHET-H10-HOLLY",
     "ebay_item_id": "880148484866",
@@ -8954,7 +8954,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-24T05:07:27+00:00",
-    "updated": "2026-11-24T05:07:27+00:00"
+    "updated": "2026-11-30T06:29:03+00:00"
   },
   {
     "id": "693",
@@ -11269,5 +11269,18 @@
     "mercari_url": "",
     "added": "2026-11-30T06:27:02+00:00",
     "updated": "2026-11-30T06:27:02+00:00"
+  },
+  {
+    "id": "871",
+    "description": "2026 Topps Holiday H10 Crochet 3 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-CROCHET-H10-3",
+    "ebay_item_id": "880164403928",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T06:29:03+00:00",
+    "updated": "2026-11-30T06:29:03+00:00"
   }
 ]
