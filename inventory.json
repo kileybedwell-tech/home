@@ -8959,7 +8959,7 @@
   {
     "id": "693",
     "description": "2026 Topps Holiday H71 Jakob Marsee RC Glitter card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-MARSEE-H71-GLITTER",
     "ebay_item_id": "880148485020",
@@ -8967,7 +8967,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-24T05:07:27+00:00",
-    "updated": "2026-11-24T05:07:27+00:00"
+    "updated": "2026-11-30T06:22:05+00:00"
   },
   {
     "id": "694",
@@ -10038,7 +10038,7 @@
   {
     "id": "776",
     "description": "2026 Topps Holiday H71 Jakob Marsee RC base card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-MARSEE-H71-BASE",
     "ebay_item_id": "880161279569",
@@ -10046,7 +10046,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T06:16:06+00:00",
-    "updated": "2026-11-29T06:16:15+00:00"
+    "updated": "2026-11-30T06:22:03+00:00"
   },
   {
     "id": "777",
@@ -11217,5 +11217,18 @@
     "mercari_url": "",
     "added": "2026-11-30T06:05:55+00:00",
     "updated": "2026-11-30T06:05:55+00:00"
+  },
+  {
+    "id": "867",
+    "description": "2026 Topps Holiday H71 Marsee RC 3 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-MARSEE-H71-3",
+    "ebay_item_id": "880164393676",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T06:22:05+00:00",
+    "updated": "2026-11-30T06:22:05+00:00"
   }
 ]
