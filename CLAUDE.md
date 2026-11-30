@@ -143,6 +143,13 @@
     and #33) stay singles ("Of course they should be singles. They are so
     far apart"). Lot only close runs (#1-#2, #7 and #9) - and don't ask
     about far-apart ones.
+  - **Only offer a lot you can actually build** (Kiley, Nov 29 2026:
+    "Don't ask to make a lot if you can't do it"). A lot needs a group
+    photo, so every item in it must have photos saved under `photos/`.
+    Listings made outside this tool (no local photos; eBay's image host is
+    blocked from cloud sessions) can't be lotted. In that case, list the
+    new item as a single without asking, and don't offer the lot or ask
+    her to send photos of the old item.
   - **Ignore duplicates** (Kiley, Nov 7 2026). When a batch includes
     photos of something already listed (a resend, or "same copy"), skip it
     quietly: no draft, no question about a second copy. A one-line note
