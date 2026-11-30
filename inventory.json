@@ -10818,7 +10818,7 @@
   {
     "id": "836",
     "description": "2026 Topps Holiday H150 Junior Caminero Blue Metallic Glitter",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-CAMINERO-H150-BLUE",
     "ebay_item_id": "880164203815",
@@ -10826,7 +10826,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-30T04:38:01+00:00",
-    "updated": "2026-11-30T04:38:01+00:00"
+    "updated": "2026-11-30T04:46:07+00:00"
   },
   {
     "id": "837",
@@ -10879,5 +10879,18 @@
     "mercari_url": "",
     "added": "2026-11-30T04:44:59+00:00",
     "updated": "2026-11-30T04:45:20+00:00"
+  },
+  {
+    "id": "841",
+    "description": "2026 Topps Holiday H150 Junior Caminero 2 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-CAMINERO-H150-2",
+    "ebay_item_id": "880164211551",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T04:46:07+00:00",
+    "updated": "2026-11-30T04:46:07+00:00"
   }
 ]
