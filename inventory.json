@@ -4682,7 +4682,7 @@
   {
     "id": "364",
     "description": "Marvel Comics Presents #2 (2019) - lot with #1, drafts/comic-marvel-comics-presents-1-2-lot.json",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-MCP-2019-1-2-6-7-LOT",
     "ebay_item_id": "880161282378",
@@ -4690,7 +4690,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-07T16:32:43+00:00",
-    "updated": "2026-11-29T06:17:18+00:00"
+    "updated": "2026-11-30T05:01:23+00:00"
   },
   {
     "id": "365",
@@ -10944,5 +10944,18 @@
     "mercari_url": "",
     "added": "2026-11-30T04:57:38+00:00",
     "updated": "2026-11-30T04:57:39+00:00"
+  },
+  {
+    "id": "846",
+    "description": "Marvel Comics Presents 2019 #1, 2, 5, 6, 7 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-MCP-2019-1-2-5-6-7-LOT",
+    "ebay_item_id": "880164250372",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:01:23+00:00",
+    "updated": "2026-11-30T05:01:23+00:00"
   }
 ]
