@@ -10558,7 +10558,7 @@
   {
     "id": "816",
     "description": "Otherworld #6-7 lot 2005 Vertigo",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-OTHERWORLD-6-7-LOT-2005",
     "ebay_item_id": "880164016742",
@@ -10566,7 +10566,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-30T03:28:47+00:00",
-    "updated": "2026-11-30T03:28:47+00:00"
+    "updated": "2026-11-30T03:33:19+00:00"
   },
   {
     "id": "817",
@@ -10593,5 +10593,18 @@
     "mercari_url": "",
     "added": "2026-11-30T03:32:23+00:00",
     "updated": "2026-11-30T03:32:24+00:00"
+  },
+  {
+    "id": "819",
+    "description": "Otherworld #5-7 lot 2005 Vertigo",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-OTHERWORLD-5-7-LOT-2005",
+    "ebay_item_id": "880164034296",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T03:33:19+00:00",
+    "updated": "2026-11-30T03:33:20+00:00"
   }
 ]
