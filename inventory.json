@@ -8062,7 +8062,7 @@
   {
     "id": "624",
     "description": "2026 Topps Holiday H90 Manny Machado card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-MACHADO-H90",
     "ebay_item_id": "880141670196",
@@ -8070,7 +8070,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-22T00:31:38+00:00",
-    "updated": "2026-11-22T00:31:47+00:00"
+    "updated": "2026-11-30T05:17:01+00:00"
   },
   {
     "id": "625",
@@ -10259,7 +10259,7 @@
   {
     "id": "793",
     "description": "Captain Marvel #12 2019 Inhyuk Lee variant",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-CAPTAINMARVEL-2019-12-LEE",
     "ebay_item_id": "880162984324",
@@ -10267,7 +10267,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T19:26:03+00:00",
-    "updated": "2026-11-29T19:26:03+00:00"
+    "updated": "2026-11-30T05:17:03+00:00"
   },
   {
     "id": "794",
@@ -11009,5 +11009,31 @@
     "mercari_url": "",
     "added": "2026-11-30T05:13:32+00:00",
     "updated": "2026-11-30T05:13:32+00:00"
+  },
+  {
+    "id": "851",
+    "description": "2026 Topps Holiday H90 Machado 2 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-MACHADO-H90-2",
+    "ebay_item_id": "880164280990",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:17:01+00:00",
+    "updated": "2026-11-30T05:17:01+00:00"
+  },
+  {
+    "id": "852",
+    "description": "Captain Marvel 2019 #11-12 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-CAPTAINMARVEL-2019-11-12-LOT",
+    "ebay_item_id": "880164281118",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:17:03+00:00",
+    "updated": "2026-11-30T05:17:03+00:00"
   }
 ]
