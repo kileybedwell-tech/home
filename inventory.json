@@ -9882,7 +9882,7 @@
   {
     "id": "764",
     "description": "Phantom Jack 1 2004 comic",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-PHANTOMJACK-1-2004",
     "ebay_item_id": "880161159267",
@@ -9890,7 +9890,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T05:05:56+00:00",
-    "updated": "2026-11-29T05:05:56+00:00"
+    "updated": "2026-11-30T03:10:22+00:00"
   },
   {
     "id": "765",
@@ -10476,5 +10476,31 @@
     "mercari_url": "",
     "added": "2026-11-30T02:52:59+00:00",
     "updated": "2026-11-30T02:52:59+00:00"
+  },
+  {
+    "id": "810",
+    "description": "1997 Topps #368 Curt Schilling",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1997-TOPPS-SCHILLING-368",
+    "ebay_item_id": "880163948238",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T03:10:22+00:00",
+    "updated": "2026-11-30T03:10:22+00:00"
+  },
+  {
+    "id": "811",
+    "description": "Phantom Jack #1-2 lot 2004",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-PHANTOMJACK-1-2-LOT-2004",
+    "ebay_item_id": "880163951594",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T03:10:22+00:00",
+    "updated": "2026-11-30T03:10:22+00:00"
   }
 ]
