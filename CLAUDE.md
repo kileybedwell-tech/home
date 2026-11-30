@@ -143,6 +143,9 @@
     and #33) stay singles ("Of course they should be singles. They are so
     far apart"). Lot only close runs (#1-#2, #7 and #9) - and don't ask
     about far-apart ones.
+  - **No click-to-answer question boxes** (Kiley, Nov 29 2026: "Stop the
+    messages where I click and it sends"). Never use AskUserQuestion; when
+    something truly needs her answer, ask in plain text in the reply.
   - **Only offer a lot you can actually build** (Kiley, Nov 29 2026:
     "Don't ask to make a lot if you can't do it"). A lot needs a group
     photo, so every item in it must have photos saved under `photos/`.
