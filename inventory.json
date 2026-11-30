@@ -10467,7 +10467,7 @@
   {
     "id": "809",
     "description": "New X-Men Academy X #2-4 lot 2004",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-NEWXMEN-ACADEMYX-2-4-LOT-2004",
     "ebay_item_id": "880163907692",
@@ -10475,7 +10475,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-30T02:52:59+00:00",
-    "updated": "2026-11-30T02:52:59+00:00"
+    "updated": "2026-11-30T03:39:16+00:00"
   },
   {
     "id": "810",
@@ -10619,5 +10619,18 @@
     "mercari_url": "",
     "added": "2026-11-30T03:37:36+00:00",
     "updated": "2026-11-30T03:37:36+00:00"
+  },
+  {
+    "id": "821",
+    "description": "New X-Men Academy X #1-4 lot 2004",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-NEWXMEN-ACADEMYX-1-4-LOT-2004",
+    "ebay_item_id": "880164040739",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T03:39:17+00:00",
+    "updated": "2026-11-30T03:39:17+00:00"
   }
 ]
