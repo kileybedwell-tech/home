@@ -8309,7 +8309,7 @@
   {
     "id": "643",
     "description": "2026 Topps Holiday H157 Yordan Alvarez card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-ALVAREZ-H157",
     "ebay_item_id": "880145465094",
@@ -8317,7 +8317,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-23T03:49:14+00:00",
-    "updated": "2026-11-23T03:49:18+00:00"
+    "updated": "2026-11-30T05:25:53+00:00"
   },
   {
     "id": "644",
@@ -9297,7 +9297,7 @@
   {
     "id": "719",
     "description": "2026 Topps Holiday H157 Yordan Alvarez Glitter card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-ALVAREZ-H157-GLITTER",
     "ebay_item_id": "880148584094",
@@ -9305,7 +9305,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-24T06:01:37+00:00",
-    "updated": "2026-11-24T06:01:37+00:00"
+    "updated": "2026-11-30T05:25:54+00:00"
   },
   {
     "id": "720",
@@ -10766,7 +10766,7 @@
   {
     "id": "832",
     "description": "Spider-Man's Tangled Web #1, 4, 6, 8 lot",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-SPIDERMANSTANGLEDWEB-1-4-6-8-LOT",
     "ebay_item_id": "880164164549",
@@ -10774,7 +10774,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-30T04:20:57+00:00",
-    "updated": "2026-11-30T04:20:57+00:00"
+    "updated": "2026-11-30T05:25:55+00:00"
   },
   {
     "id": "833",
@@ -11061,5 +11061,31 @@
     "mercari_url": "",
     "added": "2026-11-30T05:21:38+00:00",
     "updated": "2026-11-30T05:21:38+00:00"
+  },
+  {
+    "id": "855",
+    "description": "2026 Topps Holiday H157 Alvarez 3 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-ALVAREZ-H157-3",
+    "ebay_item_id": "880164290695",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:25:54+00:00",
+    "updated": "2026-11-30T05:25:54+00:00"
+  },
+  {
+    "id": "856",
+    "description": "Spider-Man's Tangled Web #1, 2, 4, 6, 8 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-SPIDERMANSTANGLEDWEB-1-2-4-6-8-LOT",
+    "ebay_item_id": "880164291477",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:25:56+00:00",
+    "updated": "2026-11-30T05:25:56+00:00"
   }
 ]
