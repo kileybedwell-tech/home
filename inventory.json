@@ -9635,7 +9635,7 @@
   {
     "id": "745",
     "description": "Captain Marvel 2019 #4-5 lot comic",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-CAPTAINMARVEL-2019-4-5-LOT",
     "ebay_item_id": "880151180311",
@@ -9643,7 +9643,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-25T05:42:07+00:00",
-    "updated": "2026-11-25T05:42:08+00:00"
+    "updated": "2026-11-30T03:47:33+00:00"
   },
   {
     "id": "746",
@@ -10012,7 +10012,7 @@
   {
     "id": "774",
     "description": "Captain Marvel 1 2019 comic",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-CAPTAINMARVEL-2019-1",
     "ebay_item_id": "880161217481",
@@ -10020,7 +10020,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-29T05:41:50+00:00",
-    "updated": "2026-11-29T05:42:10+00:00"
+    "updated": "2026-11-30T03:47:32+00:00"
   },
   {
     "id": "775",
@@ -10645,5 +10645,18 @@
     "mercari_url": "",
     "added": "2026-11-30T03:46:05+00:00",
     "updated": "2026-11-30T03:46:05+00:00"
+  },
+  {
+    "id": "823",
+    "description": "Captain Marvel 2019 #1, 2, 4, 5 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-CAPTAINMARVEL-2019-1-2-4-5-LOT",
+    "ebay_item_id": "880164063248",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T03:47:33+00:00",
+    "updated": "2026-11-30T03:47:33+00:00"
   }
 ]
