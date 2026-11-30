@@ -2363,7 +2363,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-10-21T20:51:32+00:00",
-    "updated": "2026-10-28T23:21:29+00:00"
+    "updated": "2026-11-30T05:21:38+00:00"
   },
   {
     "id": "186",
@@ -4045,7 +4045,7 @@
   {
     "id": "315",
     "description": "Outsiders 2003 run lot, 19 issues (#1-14, 16-21, no #15) - 10-day auction from 19.99",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-OUTSIDERS-2003-RUN-LOT",
     "ebay_item_id": "880060071793",
@@ -4053,7 +4053,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-10-28T23:21:29+00:00",
-    "updated": "2026-10-28T23:21:33+00:00"
+    "updated": "2026-11-30T05:21:38+00:00"
   },
   {
     "id": "316",
@@ -8452,7 +8452,7 @@
   {
     "id": "654",
     "description": "2026 Topps Holiday H199 Rafael Devers card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-DEVERS-H199",
     "ebay_item_id": "880145594673",
@@ -8460,7 +8460,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-23T04:36:52+00:00",
-    "updated": "2026-11-23T04:36:52+00:00"
+    "updated": "2026-11-30T05:21:37+00:00"
   },
   {
     "id": "655",
@@ -9453,7 +9453,7 @@
   {
     "id": "731",
     "description": "2026 Topps Holiday devers-h199-glitter card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-TOPPS-HOLIDAY-DEVERS-H199-GLITTER",
     "ebay_item_id": "880148616473",
@@ -9461,7 +9461,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-24T06:16:43+00:00",
-    "updated": "2026-11-24T06:16:43+00:00"
+    "updated": "2026-11-30T05:21:37+00:00"
   },
   {
     "id": "732",
@@ -11035,5 +11035,31 @@
     "mercari_url": "",
     "added": "2026-11-30T05:17:03+00:00",
     "updated": "2026-11-30T05:17:03+00:00"
+  },
+  {
+    "id": "853",
+    "description": "2026 Topps Holiday H199 Devers 3 card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-2026-HOLIDAY-DEVERS-H199-3",
+    "ebay_item_id": "880164285735",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:21:38+00:00",
+    "updated": "2026-11-30T05:21:38+00:00"
+  },
+  {
+    "id": "854",
+    "description": "Outsiders 2003 complete run #1-21 lot (20 books)",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-OUTSIDERS-2003-RUN-1-21-LOT",
+    "ebay_item_id": "880164286094",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:21:38+00:00",
+    "updated": "2026-11-30T05:21:38+00:00"
   }
 ]
