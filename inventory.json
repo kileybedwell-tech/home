@@ -4721,7 +4721,7 @@
   {
     "id": "367",
     "description": "Captain America #8 (Marvel 2019) - draft drafts/comic-captain-america-8-2019.json",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-CAPTAMERICA-2019-8",
     "ebay_item_id": "880092657994",
@@ -4729,7 +4729,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-07T16:37:30+00:00",
-    "updated": "2026-11-07T16:39:19+00:00"
+    "updated": "2026-11-30T05:10:35+00:00"
   },
   {
     "id": "368",
@@ -10970,5 +10970,18 @@
     "mercari_url": "",
     "added": "2026-11-30T05:05:49+00:00",
     "updated": "2026-11-30T05:05:49+00:00"
+  },
+  {
+    "id": "848",
+    "description": "Captain America 2019 #7-8 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-CAPTAMERICA-2019-7-8-LOT",
+    "ebay_item_id": "880164268249",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T05:10:35+00:00",
+    "updated": "2026-11-30T05:10:35+00:00"
   }
 ]
