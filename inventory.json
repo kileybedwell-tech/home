@@ -10831,7 +10831,7 @@
   {
     "id": "837",
     "description": "Amazing Spider-Man #30 (471) 2001 1st Ezekiel Morlun",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-ASM-30-2001",
     "ebay_item_id": "880164203928",
@@ -10839,7 +10839,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-30T04:38:01+00:00",
-    "updated": "2026-11-30T04:38:02+00:00"
+    "updated": "2026-11-30T06:39:13+00:00"
   },
   {
     "id": "838",
@@ -11295,5 +11295,18 @@
     "mercari_url": "",
     "added": "2026-11-30T06:32:49+00:00",
     "updated": "2026-11-30T06:32:49+00:00"
+  },
+  {
+    "id": "873",
+    "description": "Amazing Spider-Man #30-31 lot 2001",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-ASM-30-31-LOT-2001",
+    "ebay_item_id": "880164446344",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-11-30T06:39:13+00:00",
+    "updated": "2026-11-30T06:39:13+00:00"
   }
 ]
