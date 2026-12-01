@@ -143,6 +143,14 @@
     and #33) stay singles ("Of course they should be singles. They are so
     far apart"). Lot only close runs (#1-#2, #7 and #9) - and don't ask
     about far-apart ones.
+  - **Always check SOLD listings, not just asking prices** (Kiley, Dec 1
+    2026: "Make sure you're always checking sold listings"). `price-check`
+    and the Browse API only see active listings (asking prices). Before
+    pricing anything, and before saying a variant or item is or isn't
+    worth more, WebSearch for sold/completed prices (e.g. `<item> ebay
+    sold`, PriceCharting, Comics Price Guide sales, GoCollect) and quote
+    those. Say plainly when no sold data turns up instead of passing off
+    asking prices as value.
   - **No click-to-answer question boxes** (Kiley, Nov 29 2026: "Stop the
     messages where I click and it sends"). Never use AskUserQuestion; when
     something truly needs her answer, ask in plain text in the reply.
