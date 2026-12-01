@@ -11503,5 +11503,31 @@
     "mercari_url": "",
     "added": "2026-12-01T21:18:33+00:00",
     "updated": "2026-12-01T21:18:33+00:00"
+  },
+  {
+    "id": "889",
+    "description": "Deathstroke Rebirth #1 2016",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-DEATHSTROKE-REBIRTH-1-2016",
+    "ebay_item_id": "880169442215",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-01T21:23:40+00:00",
+    "updated": "2026-12-01T21:23:40+00:00"
+  },
+  {
+    "id": "890",
+    "description": "Deathstroke #1 2016 Rebirth",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-DEATHSTROKE-1-2016",
+    "ebay_item_id": "880169442441",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-01T21:23:40+00:00",
+    "updated": "2026-12-01T21:23:40+00:00"
   }
 ]
