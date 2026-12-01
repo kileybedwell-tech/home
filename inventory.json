@@ -11464,5 +11464,31 @@
     "mercari_url": "",
     "added": "2026-12-01T19:14:49+00:00",
     "updated": "2026-12-01T19:14:49+00:00"
+  },
+  {
+    "id": "886",
+    "description": "Green Arrow 2016 #1-2 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-GREENARROW-2016-1-2-LOT",
+    "ebay_item_id": "880169423441",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-01T21:12:18+00:00",
+    "updated": "2026-12-01T21:12:19+00:00"
+  },
+  {
+    "id": "887",
+    "description": "Green Arrow Rebirth #1 2016",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-GREENARROW-REBIRTH-1-2016",
+    "ebay_item_id": "880169423833",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-01T21:12:19+00:00",
+    "updated": "2026-12-01T21:12:19+00:00"
   }
 ]
