@@ -11338,7 +11338,7 @@
   {
     "id": "876",
     "description": "Spider-Man's Tangled Web #1, 2, 4, 6, 8, 10 lot",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-SPIDERMANSTANGLEDWEB-1-10-6ISSUE-LOT",
     "ebay_item_id": "880166689698",
@@ -11346,6 +11346,19 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-01T00:13:11+00:00",
-    "updated": "2026-12-01T00:13:11+00:00"
+    "updated": "2026-12-01T00:15:04+00:00"
+  },
+  {
+    "id": "877",
+    "description": "Spider-Man's Tangled Web 7 issue lot #1, 2, 4, 5, 6, 8, 10",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-SPIDERMANSTANGLEDWEB-7ISSUE-LOT",
+    "ebay_item_id": "880166692730",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-01T00:15:04+00:00",
+    "updated": "2026-12-01T00:15:04+00:00"
   }
 ]
