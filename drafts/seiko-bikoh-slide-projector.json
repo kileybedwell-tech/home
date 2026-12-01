@@ -1,0 +1,32 @@
+{
+  "sku": "SEIKO-BIKOH-SLIDE-PROJ",
+  "title": "Vintage Seiko Bikoh Slide Projector 35mm 2x2 Made in Japan 117V Untested",
+  "price": "14.99",
+  "category_id": "15256",
+  "condition": "FOR_PARTS_OR_NOT_WORKING",
+  "condition_description": "Untested, sold as-is. Cosmetic wear: scuffs, light marks on the body and plug prongs. Lens cap included. See photos.",
+  "description": "Vintage Seiko Bikoh slide projector for 35mm (2x2) slides. Compact all-metal body with focusing lens, lens cap, slide slot and attached AC power cord with switch. Spec plate: AC 117V, lamp 6V 18W, 28mm x 28mm, Made in Japan.\n\nCondition: untested, sold as-is for display or repair. Cosmetic wear consistent with age (scuffs and light marks) - see all photos.\n\nShips well packed.",
+  "aspects": {
+    "Brand": [
+      "Seiko"
+    ],
+    "Model": [
+      "Bikoh"
+    ],
+    "Type": [
+      "Slide Projector"
+    ],
+    "Compatible Film Format": [
+      "35mm"
+    ],
+    "Country/Region of Manufacture": [
+      "Japan"
+    ]
+  },
+  "package": {
+    "weight_lb": 2,
+    "length_in": 10,
+    "width_in": 8,
+    "height_in": 6
+  }
+}
