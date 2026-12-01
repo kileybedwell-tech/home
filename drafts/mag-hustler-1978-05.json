@@ -31,5 +31,13 @@
     "length_in": 15,
     "width_in": 10,
     "height_in": 2
+  },
+  "vinted": {
+    "title": "Hustler Magazine May 1978 Vintage",
+    "price": "12.99",
+    "photos": [
+      "front.jpg",
+      "back.jpg"
+    ]
   }
 }
