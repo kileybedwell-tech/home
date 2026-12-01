@@ -4799,7 +4799,7 @@
   {
     "id": "373",
     "description": "Brave and the Bold Batman and Wonder Woman #2, 4, 5 lot - draft",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-BRAVEBOLD-BATMANWW-2-4-5-LOT",
     "ebay_item_id": "880092724935",
@@ -4807,7 +4807,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-07T17:05:13+00:00",
-    "updated": "2026-11-07T17:06:48+00:00"
+    "updated": "2026-12-01T21:18:33+00:00"
   },
   {
     "id": "374",
@@ -11490,5 +11490,18 @@
     "mercari_url": "",
     "added": "2026-12-01T21:12:19+00:00",
     "updated": "2026-12-01T21:12:19+00:00"
+  },
+  {
+    "id": "888",
+    "description": "Brave and the Bold Batman and Wonder Woman #1, 2, 4, 5 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-BRAVEBOLD-BATMANWW-1-2-4-5-LOT",
+    "ebay_item_id": "880169432912",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-01T21:18:33+00:00",
+    "updated": "2026-12-01T21:18:33+00:00"
   }
 ]
