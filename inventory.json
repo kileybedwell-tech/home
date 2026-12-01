@@ -2485,7 +2485,7 @@
   {
     "id": "195",
     "description": "Proposition Player #1 (Vertigo 1999) comic",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-PROPOSITIONPLAYER-1-2-LOT",
     "ebay_item_id": "880095868305",
@@ -2493,7 +2493,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-10-21T22:34:00+00:00",
-    "updated": "2026-11-08T16:45:10+00:00"
+    "updated": "2026-12-01T00:21:06+00:00"
   },
   {
     "id": "196",
@@ -7399,7 +7399,7 @@
   {
     "id": "573",
     "description": "Proposition Player #5 (2000) comic",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-PROPOSITIONPLAYER-5-2000",
     "ebay_item_id": "880130979205",
@@ -7407,7 +7407,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-19T00:43:39+00:00",
-    "updated": "2026-11-19T00:43:40+00:00"
+    "updated": "2026-12-01T00:21:07+00:00"
   },
   {
     "id": "574",
@@ -11373,5 +11373,18 @@
     "mercari_url": "",
     "added": "2026-12-01T00:17:11+00:00",
     "updated": "2026-12-01T00:17:11+00:00"
+  },
+  {
+    "id": "879",
+    "description": "Proposition Player #1, 2, 3, 5 lot",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-PROPOSITIONPLAYER-1-2-3-5-LOT",
+    "ebay_item_id": "880166698655",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-01T00:21:07+00:00",
+    "updated": "2026-12-01T00:21:07+00:00"
   }
 ]
