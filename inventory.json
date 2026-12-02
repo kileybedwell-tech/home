@@ -11377,7 +11377,7 @@
   {
     "id": "879",
     "description": "Proposition Player #1, 2, 3, 5 lot",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "COMIC-PROPOSITIONPLAYER-1-2-3-5-LOT",
     "ebay_item_id": "880166698655",
@@ -11385,7 +11385,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-01T00:21:07+00:00",
-    "updated": "2026-12-01T00:21:07+00:00"
+    "updated": "2026-12-02T23:40:27+00:00"
   },
   {
     "id": "880",
@@ -11594,5 +11594,18 @@
     "mercari_url": "",
     "added": "2026-12-02T23:38:31+00:00",
     "updated": "2026-12-02T23:38:31+00:00"
+  },
+  {
+    "id": "896",
+    "description": "Proposition Player #1-6 complete set",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-PROPOSITIONPLAYER-1-6-LOT",
+    "ebay_item_id": "880172688141",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-02T23:40:27+00:00",
+    "updated": "2026-12-02T23:40:27+00:00"
   }
 ]
