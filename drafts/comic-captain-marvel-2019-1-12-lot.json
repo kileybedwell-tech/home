@@ -43,7 +43,7 @@
     ]
   },
   "package": {
-    "weight_lb": 3,
+    "weight_lb": 7,
     "length_in": 13,
     "width_in": 10,
     "height_in": 3
