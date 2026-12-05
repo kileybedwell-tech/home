@@ -85,7 +85,8 @@
     only. A slab goes buyer-paid calculated USPS Ground Advantage
     (`--fulfillment-policy 253136828026`) with a real package (about 8 x 6
     x 2 in, 1 lb). On 2026-12-04 a graded Tacko Fall sold for $7 on the
-    free eBay Standard Envelope policy, and Kiley paid the parcel postage.
+    free eBay Standard Envelope policy, and Kiley paid $6.65 for the Ground
+    Advantage label against a $5.78 payout: the sale lost her $0.87.
     `create`, `publish` and `shipping-audit` now refuse a graded card
     (condition 2750) on a free, flat-rate or envelope policy, and
     `shipping-audit --fix` moves it to 253136828026 at 8 x 6 x 2 in, 1 lb.
