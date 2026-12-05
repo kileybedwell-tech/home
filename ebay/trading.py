@@ -271,6 +271,7 @@ def get_item(config: Config, tokens: TokenStore, item_id: str) -> dict[str, Any]
         "pictureUrls": picture_urls,
         "sku": _text(_child(item, "SKU")),
         "categoryId": _text(_child(_child(item, "PrimaryCategory"), "CategoryID")),
+        "conditionId": _text(_child(item, "ConditionID")),
         "shippingPolicyId": _text(_child(ship, "ShippingProfileID")) if ship is not None else "",
         "package": {"weight": {"value": ounces}, "dimensions": dims},
     }

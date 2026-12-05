@@ -3,7 +3,9 @@
 Kiley's standing rule. A listing with no package weight or size makes eBay
 default the label to 1 oz and 1x1x1 in, and a non-card listing on the free
 Standard Envelope policy means the buyer pays nothing for postage - both have
-cost her money on items that sold. Only trading cards may ship free.
+cost her money on items that sold. Only trading cards may ship free, and
+only raw ones: a graded slab cannot go in an envelope (a graded Tacko Fall
+sold on the free envelope policy on 2026-12-04 and Kiley paid parcel postage).
 
 This module is the single place that knows the rule: ``create`` and
 ``publish`` refuse listings that break it, and ``shipping-audit`` sweeps every
@@ -31,6 +33,14 @@ REPAIR_PACKAGES: dict[str, dict[str, float]] = {
 }
 FALLBACK_PACKAGE = {"oz": 32, "l": 10, "w": 8, "h": 4}
 
+#: A graded slab in a padded mailer: whole pounds only, per Kiley.
+GRADED_PACKAGE = {"oz": 16, "l": 8, "w": 6, "h": 2}
+
+#: The conditionId eBay's card categories use for "Graded", and the
+#: Inventory API enum token it is repurposed onto (see listing.py).
+GRADED_CONDITION_ID = "2750"
+GRADED_CONDITION_ENUM = "LIKE_NEW"
+
 
 def free_policy_ids(client: EbayClient) -> set[str]:
     """Fulfillment policies a non-card listing must not use.
@@ -54,6 +64,27 @@ def free_policy_ids(client: EbayClient) -> set[str]:
     return free
 
 
+def envelope_policy_ids(client: EbayClient) -> set[str]:
+    """Fulfillment policies that ship by letter or envelope - fine for a raw
+    card, never for a graded slab, which is a parcel."""
+    out = set()
+    for policy in client.fulfillment_policies():
+        codes = [
+            str(svc.get("shippingServiceCode", ""))
+            for option in policy.get("shippingOptions", [])
+            for svc in option.get("shippingServices", [])
+        ]
+        if any("envelope" in c.lower() or "letter" in c.lower() for c in codes):
+            out.add(policy["fulfillmentPolicyId"])
+    return out
+
+
+def is_graded(category_id: str, condition: str) -> bool:
+    """A card listed in the Graded condition, by conditionId or enum token."""
+    return str(category_id) in CARD_CATEGORIES and str(condition) in (
+        GRADED_CONDITION_ID, GRADED_CONDITION_ENUM)
+
+
 def package_ok(package: dict[str, Any] | None) -> bool:
     """A weight above zero and all three dimensions above zero."""
     if not package:
@@ -64,10 +95,19 @@ def package_ok(package: dict[str, Any] | None) -> bool:
 
 
 def problems(category_id: str, fulfillment_policy_id: str, package: dict | None,
-             free_ids: set[str]) -> list[str]:
+             free_ids: set[str], graded: bool = False,
+             envelope_ids: set[str] | None = None) -> list[str]:
     """What is wrong with this listing's shipping, if anything."""
     out = []
     is_card = str(category_id) in CARD_CATEGORIES
+    if graded:
+        if fulfillment_policy_id in free_ids:
+            out.append("graded card on a free or flat-rate shipping policy (must be calculated USPS)")
+        elif envelope_ids and fulfillment_policy_id in envelope_ids:
+            out.append("graded card on an envelope policy (a slab ships as a parcel)")
+        if not package_ok(package):
+            out.append("no package weight/size (eBay would default the label to 1 oz, 1x1x1)")
+        return out
     if not is_card and fulfillment_policy_id in free_ids:
         out.append("non-card item on a free or flat-rate shipping policy (must be calculated USPS)")
     if not is_card and not package_ok(package):
@@ -75,8 +115,8 @@ def problems(category_id: str, fulfillment_policy_id: str, package: dict | None,
     return out
 
 
-def repair_package(category_id: str) -> dict[str, Any]:
-    p = REPAIR_PACKAGES.get(str(category_id), FALLBACK_PACKAGE)
+def repair_package(category_id: str, graded: bool = False) -> dict[str, Any]:
+    p = GRADED_PACKAGE if graded else REPAIR_PACKAGES.get(str(category_id), FALLBACK_PACKAGE)
     return {
         "dimensions": {"length": p["l"], "width": p["w"], "height": p["h"], "unit": "INCH"},
         "weight": {"value": p["oz"], "unit": "OUNCE"},
@@ -85,14 +125,18 @@ def repair_package(category_id: str) -> dict[str, Any]:
     }
 
 
-def check_offer(client: EbayClient, offer: dict[str, Any], free_ids: set[str]) -> list[str]:
+def check_offer(client: EbayClient, offer: dict[str, Any], free_ids: set[str],
+                envelope_ids: set[str] | None = None) -> list[str]:
     """Problems with an Inventory API offer and its inventory item."""
     item = client.get_inventory_item(offer["sku"])
+    category = offer.get("categoryId", "")
     return problems(
-        offer.get("categoryId", ""),
+        category,
         (offer.get("listingPolicies") or {}).get("fulfillmentPolicyId", ""),
         item.get("packageWeightAndSize"),
         free_ids,
+        graded=is_graded(category, item.get("condition", "")),
+        envelope_ids=envelope_ids,
     )
 
 
@@ -102,14 +146,17 @@ def repair_inventory_listing(client: EbayClient, sku: str, category_id: str,
     item = client.get_inventory_item(sku)
     for key in ("sku", "locale", "groupIds", "inventoryItemGroupKeys"):
         item.pop(key, None)
-    if not package_ok(item.get("packageWeightAndSize")):
+    graded = is_graded(category_id, item.get("condition", ""))
+    if graded:
+        item["packageWeightAndSize"] = repair_package(category_id, graded=True)
+    elif not package_ok(item.get("packageWeightAndSize")):
         item["packageWeightAndSize"] = repair_package(category_id)
     else:
         item["packageWeightAndSize"].setdefault("packageType", "PACKAGE_THICK_ENVELOPE")
     client.upsert_inventory_item(sku, item)
     for offer in client.offers_for_sku(sku):
         body = {k: v for k, v in offer.items() if k not in ("offerId", "status", "listing")}
-        if fix_policy or str(category_id) not in CARD_CATEGORIES:
+        if fix_policy or graded or str(category_id) not in CARD_CATEGORIES:
             body.setdefault("listingPolicies", {})["fulfillmentPolicyId"] = BUYER_PAID_POLICY
         try:
             client.update_offer(offer["offerId"], body)

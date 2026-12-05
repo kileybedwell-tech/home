@@ -380,12 +380,14 @@ def create_listing(
     policies = resolve_policies(client, policy_overrides)
     location_key = resolve_location(client, location)
 
-    # Kiley's rule: only cards ship free, and nothing lists without a package.
+    # Kiley's rule: only raw cards ship free, and nothing lists without a package.
     wrong = shipping_guard.problems(
         draft.category_id,
         policies.get("fulfillmentPolicyId", ""),
         draft.package_weight_and_size(),
         shipping_guard.free_policy_ids(client),
+        graded=shipping_guard.is_graded(draft.category_id, draft.condition_id),
+        envelope_ids=shipping_guard.envelope_policy_ids(client),
     )
     if wrong:
         raise ListingError("refusing to list: " + "; ".join(wrong))

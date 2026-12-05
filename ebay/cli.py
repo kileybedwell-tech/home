@@ -903,10 +903,12 @@ def cmd_publish(args: argparse.Namespace) -> int:
     published: list[tuple[str, str]] = []
     failed: list[tuple[str, str]] = []
     free_ids = shipping_guard.free_policy_ids(client)
+    envelope_ids = shipping_guard.envelope_policy_ids(client)
     for offer_id in args.offer_id:
         try:
             # Never let a listing go live without buyer-paid shipping and a package.
-            wrong = shipping_guard.check_offer(client, client.get_offer(offer_id), free_ids)
+            wrong = shipping_guard.check_offer(
+                client, client.get_offer(offer_id), free_ids, envelope_ids)
             if wrong:
                 failed.append((offer_id, "; ".join(wrong)))
                 print(f"{offer_id}  ->  REFUSED: {'; '.join(wrong)}", file=sys.stderr)
@@ -943,6 +945,7 @@ def cmd_shipping_audit(args: argparse.Namespace) -> int:
     """
     client = _client(args)
     free_ids = shipping_guard.free_policy_ids(client)
+    envelope_ids = shipping_guard.envelope_policy_ids(client)
     listings = list(client.active_listings())
     if args.recent:
         listings = sorted(listings, key=lambda i: int(i["itemId"]), reverse=True)[: args.recent]
@@ -966,8 +969,10 @@ def cmd_shipping_audit(args: argparse.Namespace) -> int:
                     time.sleep(2 * (attempt + 1))
         if item is None:
             continue
+        graded = shipping_guard.is_graded(item["categoryId"], item.get("conditionId", ""))
         wrong = shipping_guard.problems(
-            item["categoryId"], item["shippingPolicyId"], item["package"], free_ids
+            item["categoryId"], item["shippingPolicyId"], item["package"], free_ids,
+            graded=graded, envelope_ids=envelope_ids,
         )
         if wrong:
             bad.append((entry, item, wrong))
@@ -994,8 +999,11 @@ def cmd_shipping_audit(args: argparse.Namespace) -> int:
                 # Keep a listing's own package when it has one: only magazines
                 # and comics share a standard size, and a doll or a CD lot
                 # given the fallback box would mis-rate the label.
+                graded = shipping_guard.is_graded(item["categoryId"], item.get("conditionId", ""))
                 package = (
-                    item["package"]
+                    shipping_guard.repair_package(item["categoryId"], graded=True)
+                    if graded
+                    else item["package"]
                     if shipping_guard.package_ok(item["package"])
                     and str(item["categoryId"]) not in shipping_guard.REPAIR_PACKAGES
                     else shipping_guard.repair_package(item["categoryId"])

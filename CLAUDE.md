@@ -86,8 +86,10 @@
     (`--fulfillment-policy 253136828026`) with a real package (about 8 x 6
     x 2 in, 1 lb). On 2026-12-04 a graded Tacko Fall sold for $7 on the
     free eBay Standard Envelope policy, and Kiley paid the parcel postage.
-    `shipping-audit` does not catch this yet (it only sees the category),
-    so check the condition by hand on any card listing.
+    `create`, `publish` and `shipping-audit` now refuse a graded card
+    (condition 2750) on a free, flat-rate or envelope policy, and
+    `shipping-audit --fix` moves it to 253136828026 at 8 x 6 x 2 in, 1 lb.
+    Kiley, same day: "all graded cards should never be free shipping".
   - **Always calculated, never flat rate** (Kiley, Sep 30 2026: "always
     calculated"). "Standard shipping" (flat $5) and every other flat or free
     policy are off-limits for non-cards; `create`/`publish`/`shipping-audit`

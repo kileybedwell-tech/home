@@ -2852,6 +2852,29 @@ class ShippingGuardTests(unittest.TestCase):
         from ebay import shipping_guard
         self.assertEqual(shipping_guard.problems("183454", "FREE", None, self.FREE), [])
 
+    def test_graded_card_on_free_shipping_is_refused(self):
+        from ebay import shipping_guard
+        wrong = shipping_guard.problems("261328", "FREE", self.PKG, self.FREE, graded=True)
+        self.assertTrue(any("graded" in w for w in wrong))
+
+    def test_graded_card_on_envelope_is_refused(self):
+        from ebay import shipping_guard
+        wrong = shipping_guard.problems("261328", "ENV", self.PKG, self.FREE,
+                                        graded=True, envelope_ids={"ENV"})
+        self.assertTrue(any("envelope" in w for w in wrong))
+
+    def test_graded_card_on_buyer_paid_parcel_is_fine(self):
+        from ebay import shipping_guard
+        self.assertEqual(shipping_guard.problems(
+            "261328", "PAID", self.PKG, self.FREE, graded=True, envelope_ids={"ENV"}), [])
+
+    def test_is_graded_reads_id_or_enum_on_cards_only(self):
+        from ebay import shipping_guard
+        self.assertTrue(shipping_guard.is_graded("261328", "2750"))
+        self.assertTrue(shipping_guard.is_graded("183454", "LIKE_NEW"))
+        self.assertFalse(shipping_guard.is_graded("261328", "4000"))
+        self.assertFalse(shipping_guard.is_graded("280", "LIKE_NEW"))
+
     def test_publish_refuses_a_free_shipping_magazine(self):
         offer = {"offerId": "OF-1", "sku": "MAG", "categoryId": "280",
                  "listingPolicies": {"fulfillmentPolicyId": "FREE"}}
