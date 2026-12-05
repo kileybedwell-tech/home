@@ -79,6 +79,15 @@
     forms, raw API calls) without setting both. After any batch, run
     `python -m ebay shipping-audit` (add `--fix` to repair); it checks every
     active listing on the account, however it was made.
+  - **Graded cards (PSA/BGS/CGC/SGC slabs) never ship free or by envelope**
+    (Kiley, Dec 5 2026: "it's a graded card so obviously cant fit in a
+    standard envelope"). The card free-shipping exception covers raw cards
+    only. A slab goes buyer-paid calculated USPS Ground Advantage
+    (`--fulfillment-policy 253136828026`) with a real package (about 8 x 6
+    x 2 in, 1 lb). On 2026-12-04 a graded Tacko Fall sold for $7 on the
+    free eBay Standard Envelope policy, and Kiley paid the parcel postage.
+    `shipping-audit` does not catch this yet (it only sees the category),
+    so check the condition by hand on any card listing.
   - **Always calculated, never flat rate** (Kiley, Sep 30 2026: "always
     calculated"). "Standard shipping" (flat $5) and every other flat or free
     policy are off-limits for non-cards; `create`/`publish`/`shipping-audit`
