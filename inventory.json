@@ -11763,5 +11763,44 @@
     "mercari_url": "",
     "added": "2026-12-07T03:45:41+00:00",
     "updated": "2026-12-07T03:45:42+00:00"
+  },
+  {
+    "id": "909",
+    "description": "X-Men #26 1993 Bloodties",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-XMEN-26-1993",
+    "ebay_item_id": "880185614763",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T03:49:52+00:00",
+    "updated": "2026-12-07T03:49:52+00:00"
+  },
+  {
+    "id": "910",
+    "description": "Alpha Flight #73 1989 newsstand",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-ALPHA-FLIGHT-73-1989",
+    "ebay_item_id": "880185615120",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T03:49:53+00:00",
+    "updated": "2026-12-07T03:49:53+00:00"
+  },
+  {
+    "id": "911",
+    "description": "Phantom Guard #6 1998 Image",
+    "status": "listed",
+    "category": "",
+    "sku": "COMIC-PHANTOM-GUARD-6-1998",
+    "ebay_item_id": "880185615558",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T03:49:53+00:00",
+    "updated": "2026-12-07T03:49:53+00:00"
   }
 ]
