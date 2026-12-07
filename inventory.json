@@ -11867,5 +11867,70 @@
     "mercari_url": "",
     "added": "2026-12-07T04:02:59+00:00",
     "updated": "2026-12-07T04:02:59+00:00"
+  },
+  {
+    "id": "917",
+    "description": "2020-21 Mosaic #183 Joe Harris",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-HARRIS-183",
+    "ebay_item_id": "880185745128",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:28:43+00:00",
+    "updated": "2026-12-07T04:28:43+00:00"
+  },
+  {
+    "id": "918",
+    "description": "2020-21 Mosaic #9 Brook Lopez",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-LOPEZ-9",
+    "ebay_item_id": "880185745856",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:28:43+00:00",
+    "updated": "2026-12-07T04:28:43+00:00"
+  },
+  {
+    "id": "919",
+    "description": "2020-21 Mosaic #195 Norman Powell",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-POWELL-195",
+    "ebay_item_id": "880185746312",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:28:43+00:00",
+    "updated": "2026-12-07T04:28:43+00:00"
+  },
+  {
+    "id": "920",
+    "description": "2020-21 Mosaic #192 Maxi Kleber",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-KLEBER-192",
+    "ebay_item_id": "880185746827",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:28:43+00:00",
+    "updated": "2026-12-07T04:28:43+00:00"
+  },
+  {
+    "id": "921",
+    "description": "2020-21 Mosaic #94 Jonas Valanciunas",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-VALANCIUNAS-94",
+    "ebay_item_id": "880185747466",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:28:43+00:00",
+    "updated": "2026-12-07T04:28:44+00:00"
   }
 ]
