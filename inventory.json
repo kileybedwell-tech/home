@@ -11997,5 +11997,57 @@
     "mercari_url": "",
     "added": "2026-12-07T04:33:37+00:00",
     "updated": "2026-12-07T04:33:37+00:00"
+  },
+  {
+    "id": "927",
+    "description": "2020-21 Mosaic #153 DeAndre Jordan",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-JORDAN-153",
+    "ebay_item_id": "880185770136",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:40:05+00:00",
+    "updated": "2026-12-07T04:40:06+00:00"
+  },
+  {
+    "id": "928",
+    "description": "2020-21 Mosaic #166 Jabari Parker",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-PARKER-166",
+    "ebay_item_id": "880185770503",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:40:06+00:00",
+    "updated": "2026-12-07T04:40:06+00:00"
+  },
+  {
+    "id": "929",
+    "description": "2020-21 Mosaic #181 Kevin Knox II",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-KNOX-181",
+    "ebay_item_id": "880185770688",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:40:06+00:00",
+    "updated": "2026-12-07T04:40:06+00:00"
+  },
+  {
+    "id": "930",
+    "description": "2020-21 Mosaic #165 Christian Wood",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-WOOD-165",
+    "ebay_item_id": "880185770777",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:40:06+00:00",
+    "updated": "2026-12-07T04:40:06+00:00"
   }
 ]
