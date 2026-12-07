@@ -11932,5 +11932,70 @@
     "mercari_url": "",
     "added": "2026-12-07T04:28:43+00:00",
     "updated": "2026-12-07T04:28:44+00:00"
+  },
+  {
+    "id": "922",
+    "description": "2020-21 Mosaic #42 Paul Millsap",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-MILLSAP-42",
+    "ebay_item_id": "880185763850",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:33:36+00:00",
+    "updated": "2026-12-07T04:33:36+00:00"
+  },
+  {
+    "id": "923",
+    "description": "2020-21 Mosaic #169 Bol Bol",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-BOLBOL-169",
+    "ebay_item_id": "880185764005",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:33:36+00:00",
+    "updated": "2026-12-07T04:33:36+00:00"
+  },
+  {
+    "id": "924",
+    "description": "2020-21 Mosaic #154 Zach Collins",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-COLLINS-154",
+    "ebay_item_id": "880185764122",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:33:37+00:00",
+    "updated": "2026-12-07T04:33:37+00:00"
+  },
+  {
+    "id": "925",
+    "description": "2020-21 Mosaic #150 Doug McDermott",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-MCDERMOTT-150",
+    "ebay_item_id": "880185764181",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:33:37+00:00",
+    "updated": "2026-12-07T04:33:37+00:00"
+  },
+  {
+    "id": "926",
+    "description": "2020-21 Mosaic #149 Eric Paschall",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-PASCHALL-149",
+    "ebay_item_id": "880185764262",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T04:33:37+00:00",
+    "updated": "2026-12-07T04:33:37+00:00"
   }
 ]
