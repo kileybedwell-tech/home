@@ -11646,5 +11646,31 @@
     "mercari_url": "",
     "added": "2026-12-07T03:33:04+00:00",
     "updated": "2026-12-07T03:33:04+00:00"
+  },
+  {
+    "id": "900",
+    "description": "2020-21 Mosaic #83 Danny Green",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-GREEN-83",
+    "ebay_item_id": "880185588969",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T03:36:41+00:00",
+    "updated": "2026-12-07T03:36:42+00:00"
+  },
+  {
+    "id": "901",
+    "description": "2020-21 Mosaic #63 Derrick White",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-WHITE-63",
+    "ebay_item_id": "880185589049",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T03:36:42+00:00",
+    "updated": "2026-12-07T03:36:42+00:00"
   }
 ]
