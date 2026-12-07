@@ -11685,5 +11685,31 @@
     "mercari_url": "",
     "added": "2026-12-07T03:38:46+00:00",
     "updated": "2026-12-07T03:38:46+00:00"
+  },
+  {
+    "id": "903",
+    "description": "2020-21 Mosaic #111 Robert Covington",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-COVINGTON-111",
+    "ebay_item_id": "880185596363",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T03:40:25+00:00",
+    "updated": "2026-12-07T03:40:25+00:00"
+  },
+  {
+    "id": "904",
+    "description": "2020-21 Mosaic #138 Eric Bledsoe",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-BLEDSOE-138",
+    "ebay_item_id": "880185596506",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-07T03:40:25+00:00",
+    "updated": "2026-12-07T03:40:25+00:00"
   }
 ]
