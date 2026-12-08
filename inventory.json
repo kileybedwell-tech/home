@@ -11936,7 +11936,7 @@
   {
     "id": "922",
     "description": "2020-21 Mosaic #42 Paul Millsap",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-MILLSAP-42",
     "ebay_item_id": "880185763850",
@@ -11944,7 +11944,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T04:33:36+00:00",
-    "updated": "2026-12-07T04:33:36+00:00"
+    "updated": "2026-12-08T05:15:25+00:00"
   },
   {
     "id": "923",
@@ -12183,7 +12183,7 @@
   {
     "id": "941",
     "description": "2020-21 Illusions #98 Paul Millsap",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-MILLSAP-98",
     "ebay_item_id": "880188736930",
@@ -12191,7 +12191,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:08:07+00:00",
-    "updated": "2026-12-08T05:08:07+00:00"
+    "updated": "2026-12-08T05:15:25+00:00"
   },
   {
     "id": "942",
@@ -12270,5 +12270,18 @@
     "mercari_url": "",
     "added": "2026-12-08T05:14:33+00:00",
     "updated": "2026-12-08T05:14:33+00:00"
+  },
+  {
+    "id": "948",
+    "description": "Paul Millsap 2-card lot (Mosaic #42 + Illusions #98)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-PAUL-MILLSAP-2",
+    "ebay_item_id": "880188740301",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:15:25+00:00",
+    "updated": "2026-12-08T05:15:25+00:00"
   }
 ]
