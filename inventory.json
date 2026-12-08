@@ -11871,7 +11871,7 @@
   {
     "id": "917",
     "description": "2020-21 Mosaic #183 Joe Harris",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-HARRIS-183",
     "ebay_item_id": "880185745128",
@@ -11879,7 +11879,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T04:28:43+00:00",
-    "updated": "2026-12-07T04:28:43+00:00"
+    "updated": "2026-12-08T05:48:42+00:00"
   },
   {
     "id": "918",
@@ -12599,7 +12599,7 @@
   {
     "id": "973",
     "description": "2021-22 Donruss #112 Joe Harris",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-HARRIS-112",
     "ebay_item_id": "880188779517",
@@ -12607,7 +12607,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:47:41+00:00",
-    "updated": "2026-12-08T05:47:42+00:00"
+    "updated": "2026-12-08T05:48:42+00:00"
   },
   {
     "id": "974",
@@ -12660,5 +12660,18 @@
     "mercari_url": "",
     "added": "2026-12-08T05:47:42+00:00",
     "updated": "2026-12-08T05:47:43+00:00"
+  },
+  {
+    "id": "978",
+    "description": "Joe Harris 2-card lot (Mosaic #183 + Donruss #112)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-JOE-HARRIS-2",
+    "ebay_item_id": "880188780429",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:48:46+00:00",
+    "updated": "2026-12-08T05:48:46+00:00"
   }
 ]
