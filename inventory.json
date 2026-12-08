@@ -12040,7 +12040,7 @@
   {
     "id": "930",
     "description": "2020-21 Mosaic #165 Christian Wood",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-WOOD-165",
     "ebay_item_id": "880185770777",
@@ -12048,7 +12048,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T04:40:06+00:00",
-    "updated": "2026-12-07T04:40:06+00:00"
+    "updated": "2026-12-08T05:20:39+00:00"
   },
   {
     "id": "931",
@@ -12300,7 +12300,7 @@
   {
     "id": "950",
     "description": "2021-22 Donruss #69 Christian Wood",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-WOOD-69",
     "ebay_item_id": "880188742067",
@@ -12308,7 +12308,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:18:58+00:00",
-    "updated": "2026-12-08T05:18:58+00:00"
+    "updated": "2026-12-08T05:20:39+00:00"
   },
   {
     "id": "951",
@@ -12348,5 +12348,18 @@
     "mercari_url": "",
     "added": "2026-12-08T05:18:59+00:00",
     "updated": "2026-12-08T05:18:59+00:00"
+  },
+  {
+    "id": "954",
+    "description": "Christian Wood 2-card lot (Mosaic #165 + Donruss #69)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-CHRISTIAN-WOOD-2",
+    "ebay_item_id": "880188743303",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:20:43+00:00",
+    "updated": "2026-12-08T05:20:43+00:00"
   }
 ]
