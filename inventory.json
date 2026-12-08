@@ -12192,5 +12192,70 @@
     "mercari_url": "",
     "added": "2026-12-08T05:08:07+00:00",
     "updated": "2026-12-08T05:08:07+00:00"
+  },
+  {
+    "id": "942",
+    "description": "2020-21 Illusions #41 Rajon Rondo",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-RONDO-41",
+    "ebay_item_id": "880188738882",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:13:08+00:00",
+    "updated": "2026-12-08T05:13:08+00:00"
+  },
+  {
+    "id": "943",
+    "description": "2020-21 Illusions #84 Marcus Smart",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-SMART-84",
+    "ebay_item_id": "880188738982",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:13:08+00:00",
+    "updated": "2026-12-08T05:13:08+00:00"
+  },
+  {
+    "id": "944",
+    "description": "2018-19 Optic #31 Zach Collins",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2018-OPTIC-COLLINS-31",
+    "ebay_item_id": "880188739026",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:13:08+00:00",
+    "updated": "2026-12-08T05:13:08+00:00"
+  },
+  {
+    "id": "945",
+    "description": "2018-19 Optic #88 Lauri Markkanen",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2018-OPTIC-MARKKANEN-88",
+    "ebay_item_id": "880188739070",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:13:08+00:00",
+    "updated": "2026-12-08T05:13:08+00:00"
+  },
+  {
+    "id": "946",
+    "description": "2018-19 Optic RR #176 Aaron Holiday",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2018-OPTIC-HOLIDAY-176-RR",
+    "ebay_item_id": "880188739103",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:13:09+00:00",
+    "updated": "2026-12-08T05:13:09+00:00"
   }
 ]
