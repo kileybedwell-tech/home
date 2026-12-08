@@ -11910,7 +11910,7 @@
   {
     "id": "920",
     "description": "2020-21 Mosaic #192 Maxi Kleber",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-KLEBER-192",
     "ebay_item_id": "880185746827",
@@ -11918,7 +11918,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T04:28:43+00:00",
-    "updated": "2026-12-07T04:28:43+00:00"
+    "updated": "2026-12-08T05:59:11+00:00"
   },
   {
     "id": "921",
@@ -12677,7 +12677,7 @@
   {
     "id": "979",
     "description": "2021-22 Donruss #150 Maxi Kleber",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-KLEBER-150",
     "ebay_item_id": "880188788617",
@@ -12685,7 +12685,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:58:31+00:00",
-    "updated": "2026-12-08T05:58:31+00:00"
+    "updated": "2026-12-08T05:59:11+00:00"
   },
   {
     "id": "980",
@@ -12712,5 +12712,18 @@
     "mercari_url": "",
     "added": "2026-12-08T05:58:32+00:00",
     "updated": "2026-12-08T05:58:32+00:00"
+  },
+  {
+    "id": "982",
+    "description": "Maxi Kleber 2-card lot (Mosaic #192 + Donruss #150)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-MAXI-KLEBER-2",
+    "ebay_item_id": "880188793185",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:59:15+00:00",
+    "updated": "2026-12-08T05:59:15+00:00"
   }
 ]
