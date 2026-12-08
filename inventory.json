@@ -11663,7 +11663,7 @@
   {
     "id": "901",
     "description": "2020-21 Mosaic #63 Derrick White",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-WHITE-63",
     "ebay_item_id": "880185589049",
@@ -11671,7 +11671,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T03:36:42+00:00",
-    "updated": "2026-12-07T03:36:42+00:00"
+    "updated": "2026-12-08T05:35:44+00:00"
   },
   {
     "id": "902",
@@ -12482,7 +12482,7 @@
   {
     "id": "964",
     "description": "2021-22 Donruss #22 Derrick White",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-WHITE-22",
     "ebay_item_id": "880188767569",
@@ -12490,6 +12490,19 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:32:37+00:00",
-    "updated": "2026-12-08T05:32:37+00:00"
+    "updated": "2026-12-08T05:35:44+00:00"
+  },
+  {
+    "id": "965",
+    "description": "Derrick White 2-card lot (Mosaic #63 + Donruss #22)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-DERRICK-WHITE-2",
+    "ebay_item_id": "880188769799",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T05:35:49+00:00",
+    "updated": "2026-12-08T05:35:49+00:00"
   }
 ]
