@@ -11650,7 +11650,7 @@
   {
     "id": "900",
     "description": "2020-21 Mosaic #83 Danny Green",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-GREEN-83",
     "ebay_item_id": "880185588969",
@@ -11658,7 +11658,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T03:36:41+00:00",
-    "updated": "2026-12-07T03:36:42+00:00"
+    "updated": "2026-12-08T06:03:54+00:00"
   },
   {
     "id": "901",
@@ -12131,7 +12131,7 @@
   {
     "id": "937",
     "description": "2020-21 Illusions #76 Josh Jackson",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-JACKSON-76",
     "ebay_item_id": "880188735383",
@@ -12139,7 +12139,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:08:06+00:00",
-    "updated": "2026-12-08T05:08:06+00:00"
+    "updated": "2026-12-08T06:04:21+00:00"
   },
   {
     "id": "938",
@@ -12235,7 +12235,7 @@
   {
     "id": "945",
     "description": "2018-19 Optic #88 Lauri Markkanen",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2018-OPTIC-MARKKANEN-88",
     "ebay_item_id": "880188739070",
@@ -12243,7 +12243,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:13:08+00:00",
-    "updated": "2026-12-08T05:13:08+00:00"
+    "updated": "2026-12-08T06:04:09+00:00"
   },
   {
     "id": "946",
@@ -12729,7 +12729,7 @@
   {
     "id": "983",
     "description": "2021-22 Donruss #176 Danny Green",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-GREEN-176",
     "ebay_item_id": "880188807413",
@@ -12737,12 +12737,12 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T06:02:48+00:00",
-    "updated": "2026-12-08T06:02:49+00:00"
+    "updated": "2026-12-08T06:03:54+00:00"
   },
   {
     "id": "984",
     "description": "2021-22 Donruss #149 Lauri Markkanen",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-MARKKANEN-149",
     "ebay_item_id": "880188807502",
@@ -12750,12 +12750,12 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T06:02:49+00:00",
-    "updated": "2026-12-08T06:02:49+00:00"
+    "updated": "2026-12-08T06:04:09+00:00"
   },
   {
     "id": "985",
     "description": "2021-22 Donruss #161 Josh Jackson",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-JACKSON-161",
     "ebay_item_id": "880188807602",
@@ -12763,7 +12763,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T06:02:49+00:00",
-    "updated": "2026-12-08T06:02:49+00:00"
+    "updated": "2026-12-08T06:04:22+00:00"
   },
   {
     "id": "986",
@@ -12790,5 +12790,44 @@
     "mercari_url": "",
     "added": "2026-12-08T06:02:49+00:00",
     "updated": "2026-12-08T06:02:50+00:00"
+  },
+  {
+    "id": "988",
+    "description": "Danny Green 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-DANNY-GREEN-2",
+    "ebay_item_id": "880188809500",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T06:03:54+00:00",
+    "updated": "2026-12-08T06:03:55+00:00"
+  },
+  {
+    "id": "989",
+    "description": "Lauri Markkanen 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-LAURI-MARKKANEN-2",
+    "ebay_item_id": "880188809623",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T06:04:09+00:00",
+    "updated": "2026-12-08T06:04:09+00:00"
+  },
+  {
+    "id": "990",
+    "description": "Josh Jackson 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-JOSH-JACKSON-2",
+    "ebay_item_id": "880188809765",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-08T06:04:22+00:00",
+    "updated": "2026-12-08T06:04:22+00:00"
   }
 ]
