@@ -13193,5 +13193,31 @@
     "mercari_url": "",
     "added": "2026-12-09T05:56:36+00:00",
     "updated": "2026-12-09T05:56:36+00:00"
+  },
+  {
+    "id": "1019",
+    "description": "2020-21 Mosaic #137 Cam Reddish",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-REDDISH-137",
+    "ebay_item_id": "880191501134",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T05:59:17+00:00",
+    "updated": "2026-12-09T05:59:18+00:00"
+  },
+  {
+    "id": "1020",
+    "description": "2020-21 Mosaic #134 Terrence Ross",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-ROSS-134",
+    "ebay_item_id": "880191501797",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T05:59:18+00:00",
+    "updated": "2026-12-09T05:59:18+00:00"
   }
 ]
