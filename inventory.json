@@ -13219,5 +13219,31 @@
     "mercari_url": "",
     "added": "2026-12-09T05:59:18+00:00",
     "updated": "2026-12-09T05:59:18+00:00"
+  },
+  {
+    "id": "1021",
+    "description": "2020-21 Mosaic #51 Jeff Teague",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-TEAGUE-51",
+    "ebay_item_id": "880191518982",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:02:59+00:00",
+    "updated": "2026-12-09T06:03:00+00:00"
+  },
+  {
+    "id": "1022",
+    "description": "2020-21 Mosaic #19 P.J. Tucker",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-TUCKER-19",
+    "ebay_item_id": "880191519333",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:03:00+00:00",
+    "updated": "2026-12-09T06:03:00+00:00"
   }
 ]
