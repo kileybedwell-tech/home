@@ -12144,7 +12144,7 @@
   {
     "id": "938",
     "description": "2020-21 Illusions #63 Harrison Barnes",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-BARNES-63",
     "ebay_item_id": "880188735433",
@@ -12152,7 +12152,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:08:06+00:00",
-    "updated": "2026-12-08T05:08:07+00:00"
+    "updated": "2026-12-09T05:34:39+00:00"
   },
   {
     "id": "939",
@@ -12924,7 +12924,7 @@
   {
     "id": "998",
     "description": "2020-21 Mosaic #180 Harrison Barnes",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-BARNES-180",
     "ebay_item_id": "880191476191",
@@ -12932,7 +12932,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:33:05+00:00",
-    "updated": "2026-12-09T05:33:05+00:00"
+    "updated": "2026-12-09T05:34:39+00:00"
   },
   {
     "id": "999",
@@ -12959,5 +12959,18 @@
     "mercari_url": "",
     "added": "2026-12-09T05:33:06+00:00",
     "updated": "2026-12-09T05:33:06+00:00"
+  },
+  {
+    "id": "1001",
+    "description": "Harrison Barnes 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-HARRISON-BARNES-2",
+    "ebay_item_id": "880191477788",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T05:34:39+00:00",
+    "updated": "2026-12-09T05:34:39+00:00"
   }
 ]
