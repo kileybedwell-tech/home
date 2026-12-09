@@ -11884,7 +11884,7 @@
   {
     "id": "918",
     "description": "2020-21 Mosaic #9 Brook Lopez",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-LOPEZ-9",
     "ebay_item_id": "880185745856",
@@ -11892,7 +11892,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T04:28:43+00:00",
-    "updated": "2026-12-07T04:28:43+00:00"
+    "updated": "2026-12-09T05:49:39+00:00"
   },
   {
     "id": "919",
@@ -13093,7 +13093,7 @@
   {
     "id": "1011",
     "description": "2020-21 Flux #99 Brook Lopez",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-FLUX-LOPEZ-99",
     "ebay_item_id": "880191487511",
@@ -13101,6 +13101,19 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:48:38+00:00",
-    "updated": "2026-12-09T05:48:38+00:00"
+    "updated": "2026-12-09T05:49:39+00:00"
+  },
+  {
+    "id": "1012",
+    "description": "Brook Lopez 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-BROOK-LOPEZ-2",
+    "ebay_item_id": "880191488040",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T05:49:39+00:00",
+    "updated": "2026-12-09T05:49:39+00:00"
   }
 ]
