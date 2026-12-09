@@ -11975,7 +11975,7 @@
   {
     "id": "925",
     "description": "2020-21 Mosaic #150 Doug McDermott",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-MCDERMOTT-150",
     "ebay_item_id": "880185764181",
@@ -11983,7 +11983,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T04:33:37+00:00",
-    "updated": "2026-12-07T04:33:37+00:00"
+    "updated": "2026-12-09T05:53:54+00:00"
   },
   {
     "id": "926",
@@ -13145,7 +13145,7 @@
   {
     "id": "1015",
     "description": "2021-22 Donruss #158 Doug McDermott",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-MCDERMOTT-158",
     "ebay_item_id": "880191490777",
@@ -13153,6 +13153,19 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:52:40+00:00",
-    "updated": "2026-12-09T05:52:40+00:00"
+    "updated": "2026-12-09T05:53:54+00:00"
+  },
+  {
+    "id": "1016",
+    "description": "Doug McDermott 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-DOUG-MCDERMOTT-2",
+    "ebay_item_id": "880191492131",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T05:53:54+00:00",
+    "updated": "2026-12-09T05:53:54+00:00"
   }
 ]
