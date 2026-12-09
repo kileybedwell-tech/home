@@ -13284,5 +13284,57 @@
     "mercari_url": "",
     "added": "2026-12-09T06:06:12+00:00",
     "updated": "2026-12-09T06:06:12+00:00"
+  },
+  {
+    "id": "1026",
+    "description": "2020-21 Mosaic #43 Andrew Wiggins",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-WIGGINS-43",
+    "ebay_item_id": "880191532959",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:11:50+00:00",
+    "updated": "2026-12-09T06:11:50+00:00"
+  },
+  {
+    "id": "1027",
+    "description": "2020-21 Mosaic #27 PJ Washington Jr.",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-WASHINGTON-27",
+    "ebay_item_id": "880191533218",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:11:50+00:00",
+    "updated": "2026-12-09T06:11:50+00:00"
+  },
+  {
+    "id": "1028",
+    "description": "2020-21 Select Concourse #6 Andrew Wiggins",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-SELECT-WIGGINS-6",
+    "ebay_item_id": "880191533428",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:11:50+00:00",
+    "updated": "2026-12-09T06:11:51+00:00"
+  },
+  {
+    "id": "1029",
+    "description": "2020-21 Mosaic #60 Ivica Zubac",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-ZUBAC-60",
+    "ebay_item_id": "880191533620",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:11:51+00:00",
+    "updated": "2026-12-09T06:11:51+00:00"
   }
 ]
