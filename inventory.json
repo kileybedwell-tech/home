@@ -12404,7 +12404,7 @@
   {
     "id": "958",
     "description": "2021-22 Donruss #94 Donte DiVincenzo",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-DIVINCENZO-94",
     "ebay_item_id": "880188744983",
@@ -12412,7 +12412,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:23:59+00:00",
-    "updated": "2026-12-08T05:23:59+00:00"
+    "updated": "2026-12-09T05:39:54+00:00"
   },
   {
     "id": "959",
@@ -13002,7 +13002,7 @@
   {
     "id": "1004",
     "description": "2020-21 Mosaic #13 Donte DiVincenzo",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-DIVINCENZO-13",
     "ebay_item_id": "880191481619",
@@ -13010,6 +13010,19 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:39:11+00:00",
-    "updated": "2026-12-09T05:39:11+00:00"
+    "updated": "2026-12-09T05:39:53+00:00"
+  },
+  {
+    "id": "1005",
+    "description": "Donte DiVincenzo 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-DONTE-DIVINCENZO-2",
+    "ebay_item_id": "880191481988",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T05:39:54+00:00",
+    "updated": "2026-12-09T05:39:54+00:00"
   }
 ]
