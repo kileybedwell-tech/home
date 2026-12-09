@@ -12833,7 +12833,7 @@
   {
     "id": "991",
     "description": "2021-22 Donruss #163 Terrence Ross",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-ROSS-163",
     "ebay_item_id": "880188813900",
@@ -12841,7 +12841,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T06:07:46+00:00",
-    "updated": "2026-12-08T06:07:46+00:00"
+    "updated": "2026-12-09T06:03:34+00:00"
   },
   {
     "id": "992",
@@ -13210,7 +13210,7 @@
   {
     "id": "1020",
     "description": "2020-21 Mosaic #134 Terrence Ross",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-ROSS-134",
     "ebay_item_id": "880191501797",
@@ -13218,7 +13218,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:59:18+00:00",
-    "updated": "2026-12-09T05:59:18+00:00"
+    "updated": "2026-12-09T06:03:34+00:00"
   },
   {
     "id": "1021",
@@ -13245,5 +13245,18 @@
     "mercari_url": "",
     "added": "2026-12-09T06:03:00+00:00",
     "updated": "2026-12-09T06:03:00+00:00"
+  },
+  {
+    "id": "1023",
+    "description": "Terrence Ross 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-TERRENCE-ROSS-2",
+    "ebay_item_id": "880191521104",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:03:34+00:00",
+    "updated": "2026-12-09T06:03:34+00:00"
   }
 ]
