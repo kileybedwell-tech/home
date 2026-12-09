@@ -13258,5 +13258,31 @@
     "mercari_url": "",
     "added": "2026-12-09T06:03:34+00:00",
     "updated": "2026-12-09T06:03:34+00:00"
+  },
+  {
+    "id": "1024",
+    "description": "2020-21 Mosaic #57 Fred VanVleet",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-MOSAIC-VANVLEET-57",
+    "ebay_item_id": "880191527811",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:06:12+00:00",
+    "updated": "2026-12-09T06:06:12+00:00"
+  },
+  {
+    "id": "1025",
+    "description": "2021-22 Donruss #155 Nikola Vucevic",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-DONRUSS-VUCEVIC-155",
+    "ebay_item_id": "880191527952",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T06:06:12+00:00",
+    "updated": "2026-12-09T06:06:12+00:00"
   }
 ]
