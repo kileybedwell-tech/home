@@ -12807,7 +12807,7 @@
   {
     "id": "989",
     "description": "Lauri Markkanen 2-card lot",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-LOT-LAURI-MARKKANEN-2",
     "ebay_item_id": "880188809623",
@@ -12815,7 +12815,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T06:04:09+00:00",
-    "updated": "2026-12-08T06:04:09+00:00"
+    "updated": "2026-12-09T05:51:30+00:00"
   },
   {
     "id": "990",
@@ -13119,7 +13119,7 @@
   {
     "id": "1013",
     "description": "2020-21 Mosaic #4 Lauri Markkanen",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-MARKKANEN-4",
     "ebay_item_id": "880191488902",
@@ -13127,6 +13127,19 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:50:45+00:00",
-    "updated": "2026-12-09T05:50:45+00:00"
+    "updated": "2026-12-09T05:51:30+00:00"
+  },
+  {
+    "id": "1014",
+    "description": "Lauri Markkanen 3-card lot (Optic #88, Mosaic #4, Donruss #149)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-LAURI-MARKKANEN-3",
+    "ebay_item_id": "880191489230",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-09T05:51:30+00:00",
+    "updated": "2026-12-09T05:51:30+00:00"
   }
 ]
