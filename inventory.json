@@ -11689,7 +11689,7 @@
   {
     "id": "903",
     "description": "2020-21 Mosaic #111 Robert Covington",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-COVINGTON-111",
     "ebay_item_id": "880185596363",
@@ -11697,7 +11697,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T03:40:25+00:00",
-    "updated": "2026-12-07T03:40:25+00:00"
+    "updated": "2026-12-13T04:41:59+00:00"
   },
   {
     "id": "904",
@@ -12313,7 +12313,7 @@
   {
     "id": "951",
     "description": "2021-22 Donruss #74 Devonte' Graham",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-GRAHAM-74",
     "ebay_item_id": "880188742157",
@@ -12321,7 +12321,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:18:58+00:00",
-    "updated": "2026-12-08T05:18:58+00:00"
+    "updated": "2026-12-13T04:41:44+00:00"
   },
   {
     "id": "952",
@@ -12586,7 +12586,7 @@
   {
     "id": "972",
     "description": "2021-22 Donruss #169 Mikal Bridges",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-MIKALBRIDGES-169",
     "ebay_item_id": "880188775424",
@@ -12594,7 +12594,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:43:12+00:00",
-    "updated": "2026-12-08T05:43:12+00:00"
+    "updated": "2026-12-13T04:41:28+00:00"
   },
   {
     "id": "973",
@@ -13483,7 +13483,7 @@
   {
     "id": "1041",
     "description": "2020-21 Illusions #56 Mikal Bridges",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-MIKALBRIDGES-56",
     "ebay_item_id": "880201966748",
@@ -13491,7 +13491,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T04:40:48+00:00",
-    "updated": "2026-12-13T04:40:48+00:00"
+    "updated": "2026-12-13T04:41:28+00:00"
   },
   {
     "id": "1042",
@@ -13509,7 +13509,7 @@
   {
     "id": "1043",
     "description": "2020-21 Illusions #28 Devonte' Graham",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-GRAHAM-28",
     "ebay_item_id": "880201966898",
@@ -13517,7 +13517,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T04:40:49+00:00",
-    "updated": "2026-12-13T04:40:49+00:00"
+    "updated": "2026-12-13T04:41:44+00:00"
   },
   {
     "id": "1044",
@@ -13535,7 +13535,7 @@
   {
     "id": "1045",
     "description": "2020-21 Illusions #115 Robert Covington",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-COVINGTON-115",
     "ebay_item_id": "880201967009",
@@ -13543,6 +13543,45 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T04:40:49+00:00",
-    "updated": "2026-12-13T04:40:49+00:00"
+    "updated": "2026-12-13T04:41:59+00:00"
+  },
+  {
+    "id": "1046",
+    "description": "Mikal Bridges 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-MIKAL-BRIDGES-2",
+    "ebay_item_id": "880201967566",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:41:28+00:00",
+    "updated": "2026-12-13T04:41:28+00:00"
+  },
+  {
+    "id": "1047",
+    "description": "Devonte' Graham 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-DEVONTE-GRAHAM-2",
+    "ebay_item_id": "880201968053",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:41:44+00:00",
+    "updated": "2026-12-13T04:41:44+00:00"
+  },
+  {
+    "id": "1048",
+    "description": "Robert Covington 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-ROBERT-COVINGTON-2",
+    "ebay_item_id": "880201968273",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:41:59+00:00",
+    "updated": "2026-12-13T04:42:00+00:00"
   }
 ]
