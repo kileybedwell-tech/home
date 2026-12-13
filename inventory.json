@@ -11702,7 +11702,7 @@
   {
     "id": "904",
     "description": "2020-21 Mosaic #138 Eric Bledsoe",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-BLEDSOE-138",
     "ebay_item_id": "880185596506",
@@ -11710,7 +11710,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T03:40:25+00:00",
-    "updated": "2026-12-07T03:40:25+00:00"
+    "updated": "2026-12-13T04:35:27+00:00"
   },
   {
     "id": "905",
@@ -12287,7 +12287,7 @@
   {
     "id": "949",
     "description": "2018-19 Optic #33 Serge Ibaka",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2018-OPTIC-IBAKA-33",
     "ebay_item_id": "880188742006",
@@ -12295,7 +12295,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-08T05:18:58+00:00",
-    "updated": "2026-12-08T05:18:58+00:00"
+    "updated": "2026-12-13T04:35:10+00:00"
   },
   {
     "id": "950",
@@ -13184,7 +13184,7 @@
   {
     "id": "1018",
     "description": "2020-21 Mosaic #16 Michael Porter Jr.",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-MPJ-16",
     "ebay_item_id": "880191493613",
@@ -13192,7 +13192,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:56:36+00:00",
-    "updated": "2026-12-09T05:56:36+00:00"
+    "updated": "2026-12-13T04:35:42+00:00"
   },
   {
     "id": "1019",
@@ -13249,7 +13249,7 @@
   {
     "id": "1023",
     "description": "Terrence Ross 2-card lot",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-LOT-TERRENCE-ROSS-2",
     "ebay_item_id": "880191521104",
@@ -13257,7 +13257,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T06:03:34+00:00",
-    "updated": "2026-12-09T06:03:34+00:00"
+    "updated": "2026-12-13T04:36:12+00:00"
   },
   {
     "id": "1024",
@@ -13366,7 +13366,7 @@
   {
     "id": "1032",
     "description": "2020-21 Illusions #3 Serge Ibaka",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-IBAKA-3",
     "ebay_item_id": "880201961576",
@@ -13374,12 +13374,12 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T04:32:21+00:00",
-    "updated": "2026-12-13T04:32:21+00:00"
+    "updated": "2026-12-13T04:35:10+00:00"
   },
   {
     "id": "1033",
     "description": "2020-21 Illusions #19 Terrence Ross",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-ROSS-19",
     "ebay_item_id": "880201961731",
@@ -13387,12 +13387,12 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T04:32:22+00:00",
-    "updated": "2026-12-13T04:32:22+00:00"
+    "updated": "2026-12-13T04:36:13+00:00"
   },
   {
     "id": "1034",
     "description": "2020-21 Illusions #30 Eric Bledsoe",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-BLEDSOE-30",
     "ebay_item_id": "880201961946",
@@ -13400,12 +13400,12 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T04:32:22+00:00",
-    "updated": "2026-12-13T04:32:22+00:00"
+    "updated": "2026-12-13T04:35:27+00:00"
   },
   {
     "id": "1035",
     "description": "2020-21 Illusions #42 Michael Porter Jr.",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-MPJ-42",
     "ebay_item_id": "880201962163",
@@ -13413,7 +13413,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T04:32:22+00:00",
-    "updated": "2026-12-13T04:32:22+00:00"
+    "updated": "2026-12-13T04:35:42+00:00"
   },
   {
     "id": "1036",
@@ -13427,5 +13427,57 @@
     "mercari_url": "",
     "added": "2026-12-13T04:32:23+00:00",
     "updated": "2026-12-13T04:33:57+00:00"
+  },
+  {
+    "id": "1037",
+    "description": "Serge Ibaka 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-SERGE-IBAKA-2",
+    "ebay_item_id": "880201965006",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:35:10+00:00",
+    "updated": "2026-12-13T04:35:11+00:00"
+  },
+  {
+    "id": "1038",
+    "description": "Eric Bledsoe 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-ERIC-BLEDSOE-2",
+    "ebay_item_id": "880201965160",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:35:27+00:00",
+    "updated": "2026-12-13T04:35:27+00:00"
+  },
+  {
+    "id": "1039",
+    "description": "Michael Porter Jr. 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-MICHAEL-PORTER-JR-2",
+    "ebay_item_id": "880201965247",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:35:42+00:00",
+    "updated": "2026-12-13T04:35:42+00:00"
+  },
+  {
+    "id": "1040",
+    "description": "Terrence Ross 3-card lot (Mosaic #134, Illusions #19, Donruss #163)",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-TERRENCE-ROSS-3",
+    "ebay_item_id": "880201965524",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:36:13+00:00",
+    "updated": "2026-12-13T04:36:13+00:00"
   }
 ]
