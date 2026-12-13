@@ -29,6 +29,7 @@ BUYER_PAID_POLICY = "253136828026"
 #: waived. Add one only on her explicit word for that listing.
 APPROVED_FREE: dict[str, str] = {
     "BOOK-LENIN-1939-OGIZ-ENGLISH": "Kiley, 2026-12-13: $300 with free shipping",
+    "BOOK-SOVIET-YOUTH-FINE-ART-1961": "Kiley, 2026-12-13: $200 with free shipping",
 }
 
 
