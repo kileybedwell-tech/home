@@ -115,7 +115,8 @@
     `"package": {"weight_oz": ..., "length_in": ..., "width_in": ...,
     "height_in": ...}` in the draft (or `--weight-oz` and `--dimensions
     LxWxH`). Estimate from the item and similar live listings (mugs 8 × 8 ×
-    8 in, 2 lb; CDs 7 × 5 × 3 in, 1 lb; video games 12 × 7 × 1 in, 8 oz),
+    8 in, 2 lb; CDs 7 × 5 × 3 in, 1 lb; video games 12 × 7 × 1 in, 8 oz;
+    boxed action figures 12 × 9 × 4 in, 2 lb minimum - Kiley, Dec 13 2026),
     and show the package in the draft table for approval.
   - **Weights in pounds, never ounces** (Kiley, Oct 10 2026: "Don't use
     ounces"). Write `"weight_lb"` in drafts and show the package as lb in
