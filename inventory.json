@@ -12092,7 +12092,7 @@
   {
     "id": "934",
     "description": "2020-21 Mosaic #114 Reggie Bullock",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-MOSAIC-BULLOCK-114",
     "ebay_item_id": "880185776838",
@@ -12100,7 +12100,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-07T04:45:21+00:00",
-    "updated": "2026-12-07T04:45:21+00:00"
+    "updated": "2026-12-13T06:06:52+00:00"
   },
   {
     "id": "935",
@@ -12911,7 +12911,7 @@
   {
     "id": "997",
     "description": "2020-21 Illusions #67 Marvin Bagley III",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2020-ILLUSIONS-BAGLEY-67",
     "ebay_item_id": "880191476080",
@@ -12919,7 +12919,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-09T05:33:05+00:00",
-    "updated": "2026-12-09T05:33:05+00:00"
+    "updated": "2026-12-13T06:06:36+00:00"
   },
   {
     "id": "998",
@@ -13691,7 +13691,7 @@
   {
     "id": "1057",
     "description": "2021-22 Donruss #134 Marvin Bagley III Sacramento Kings Basketball Card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-BAGLEY-134",
     "ebay_item_id": "880202022816",
@@ -13699,12 +13699,12 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T05:19:52+00:00",
-    "updated": "2026-12-13T05:19:52+00:00"
+    "updated": "2026-12-13T06:06:36+00:00"
   },
   {
     "id": "1058",
     "description": "2021-22 Donruss #129 Reggie Bullock Dallas Mavericks Basketball Card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2021-DONRUSS-BULLOCK-129",
     "ebay_item_id": "880202022883",
@@ -13712,7 +13712,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-13T05:20:00+00:00",
-    "updated": "2026-12-13T05:20:01+00:00"
+    "updated": "2026-12-13T06:06:52+00:00"
   },
   {
     "id": "1059",
@@ -13791,5 +13791,31 @@
     "mercari_url": "",
     "added": "2026-12-13T05:55:55+00:00",
     "updated": "2026-12-13T05:55:55+00:00"
+  },
+  {
+    "id": "1065",
+    "description": "Marvin Bagley III 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-MARVIN-BAGLEY-2",
+    "ebay_item_id": "880202092638",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T06:06:37+00:00",
+    "updated": "2026-12-13T06:06:37+00:00"
+  },
+  {
+    "id": "1066",
+    "description": "Reggie Bullock 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-REGGIE-BULLOCK-2",
+    "ebay_item_id": "880202092831",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T06:06:52+00:00",
+    "updated": "2026-12-13T06:06:52+00:00"
   }
 ]
