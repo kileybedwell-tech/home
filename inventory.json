@@ -13479,5 +13479,70 @@
     "mercari_url": "",
     "added": "2026-12-13T04:36:13+00:00",
     "updated": "2026-12-13T04:36:13+00:00"
+  },
+  {
+    "id": "1041",
+    "description": "2020-21 Illusions #56 Mikal Bridges",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-MIKALBRIDGES-56",
+    "ebay_item_id": "880201966748",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:40:48+00:00",
+    "updated": "2026-12-13T04:40:48+00:00"
+  },
+  {
+    "id": "1042",
+    "description": "2020-21 Illusions #60 Jae Crowder",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-CROWDER-60",
+    "ebay_item_id": "880201966823",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:40:48+00:00",
+    "updated": "2026-12-13T04:40:49+00:00"
+  },
+  {
+    "id": "1043",
+    "description": "2020-21 Illusions #28 Devonte' Graham",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-GRAHAM-28",
+    "ebay_item_id": "880201966898",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:40:49+00:00",
+    "updated": "2026-12-13T04:40:49+00:00"
+  },
+  {
+    "id": "1044",
+    "description": "2020-21 Illusions #142 Markelle Fultz",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-FULTZ-142",
+    "ebay_item_id": "880201966954",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:40:49+00:00",
+    "updated": "2026-12-13T04:40:49+00:00"
+  },
+  {
+    "id": "1045",
+    "description": "2020-21 Illusions #115 Robert Covington",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-COVINGTON-115",
+    "ebay_item_id": "880201967009",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:40:49+00:00",
+    "updated": "2026-12-13T04:40:49+00:00"
   }
 ]
