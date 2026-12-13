@@ -13362,5 +13362,70 @@
     "mercari_url": "",
     "added": "2026-12-09T06:13:29+00:00",
     "updated": "2026-12-09T06:13:29+00:00"
+  },
+  {
+    "id": "1032",
+    "description": "2020-21 Illusions #3 Serge Ibaka",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-IBAKA-3",
+    "ebay_item_id": "880201961576",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:32:21+00:00",
+    "updated": "2026-12-13T04:32:21+00:00"
+  },
+  {
+    "id": "1033",
+    "description": "2020-21 Illusions #19 Terrence Ross",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-ROSS-19",
+    "ebay_item_id": "880201961731",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:32:22+00:00",
+    "updated": "2026-12-13T04:32:22+00:00"
+  },
+  {
+    "id": "1034",
+    "description": "2020-21 Illusions #30 Eric Bledsoe",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-BLEDSOE-30",
+    "ebay_item_id": "880201961946",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:32:22+00:00",
+    "updated": "2026-12-13T04:32:22+00:00"
+  },
+  {
+    "id": "1035",
+    "description": "2020-21 Illusions #42 Michael Porter Jr.",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2020-ILLUSIONS-MPJ-42",
+    "ebay_item_id": "880201962163",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:32:22+00:00",
+    "updated": "2026-12-13T04:32:22+00:00"
+  },
+  {
+    "id": "1036",
+    "description": "Things Remembered Boy Train Frame Engine No. 1 SKU 609126 boxed - possible dup of live trio lot 178142896445",
+    "status": "unlisted",
+    "category": "",
+    "sku": "",
+    "ebay_item_id": "",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-13T04:32:23+00:00",
+    "updated": "2026-12-13T04:32:23+00:00"
   }
 ]
