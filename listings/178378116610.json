@@ -13,7 +13,7 @@
   "condition": "Ungraded",
   "conditionDescription": "",
   "startTime": "2026-08-06T00:41:09.000Z",
-  "endTime": "2026-12-06T01:41:09.000Z",
+  "endTime": "2027-01-06T01:41:09.000Z",
   "shippingProfileId": "253183272026",
   "returnProfileId": "253125003026",
   "pictureUrls": [
@@ -33,5 +33,5 @@
   "descriptionText": "",
   "descriptionHtml": "",
   "firstArchived": "2026-10-21T19:37:40Z",
-  "lastSeen": "2026-11-24T01:04:17Z"
+  "lastSeen": "2026-12-13T05:01:22Z"
 }

@@ -14,8 +14,8 @@
   "conditionDescription": "",
   "startTime": "2026-08-10T14:38:20.000Z",
   "endTime": "2026-09-29T16:58:00.000Z",
-  "shippingProfileId": "253136828026",
-  "returnProfileId": "253125003026",
+  "shippingProfileId": "",
+  "returnProfileId": "",
   "pictureUrls": [
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/~JgAAOSwbFVnot3j/$_12.JPG?set_id=880000500F",
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/vLQAAOSwZhpnot3k/$_12.JPG?set_id=880000500F",
@@ -46,5 +46,5 @@
   "descriptionText": "This is a Seymour Mann Porcelain Doll from the Connoisseur Collection, a limited edition item that comes with its original box. The doll is 16 inches in size and made of porcelain. It is a beautiful collectible piece from Seymour Mann Dolls, known for their high-quality craftsmanship in creating porcelain dolls.",
   "descriptionHtml": "<p>This is a Seymour Mann Porcelain Doll from the Connoisseur Collection, a limited edition item that comes with its original box. The doll is 16 inches in size and made of porcelain. It is a beautiful collectible piece from Seymour Mann Dolls, known for their high-quality craftsmanship in creating porcelain dolls.</p>",
   "firstArchived": "2026-10-21T19:37:40Z",
-  "lastSeen": "2026-11-24T01:04:17Z"
+  "lastSeen": "2026-12-13T05:01:22Z"
 }

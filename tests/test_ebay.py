@@ -3278,3 +3278,14 @@ class ListingsWithCategoryTests(unittest.TestCase):
             items = list(trading_mod.listings_with_category(make_config(), FakeTokens(), max_items=1))
         self.assertEqual(len(items), 1)
         self.assertEqual(urlopen.call_count, 1)
+
+
+class ApprovedFreeShippingTests(unittest.TestCase):
+    def test_approved_sku_may_use_free_policy_but_still_needs_package(self):
+        from ebay import shipping_guard as g
+        pkg = {"weight": {"value": 160}, "dimensions": {"length": 16, "width": 13, "height": 4}}
+        self.assertEqual(g.problems("29223", "F", pkg, {"F"}, allow_free=True), [])
+        self.assertTrue(g.problems("29223", "F", pkg, {"F"}))
+        self.assertTrue(g.problems("29223", "F", None, {"F"}, allow_free=True))
+        self.assertTrue(g.approved_free("BOOK-LENIN-1939-OGIZ-ENGLISH"))
+        self.assertFalse(g.approved_free("OTHER", ""))

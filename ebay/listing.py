@@ -388,6 +388,7 @@ def create_listing(
         shipping_guard.free_policy_ids(client),
         graded=shipping_guard.is_graded(draft.category_id, draft.condition_id),
         envelope_ids=shipping_guard.envelope_policy_ids(client),
+        allow_free=shipping_guard.approved_free(draft.sku),
     )
     if wrong:
         raise ListingError("refusing to list: " + "; ".join(wrong))

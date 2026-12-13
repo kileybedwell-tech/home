@@ -24,6 +24,18 @@ CARD_CATEGORIES = frozenset({"261328", "261329", "183454", "183050"})
 #: Buyer-paid calculated USPS Ground Advantage, 2 business days.
 BUYER_PAID_POLICY = "253136828026"
 
+#: Listings Kiley explicitly approved for free shipping, by SKU or item id.
+#: The package rule still applies to them; only the free-policy check is
+#: waived. Add one only on her explicit word for that listing.
+APPROVED_FREE: dict[str, str] = {
+    "BOOK-LENIN-1939-OGIZ-ENGLISH": "Kiley, 2026-12-13: $300 with free shipping",
+}
+
+
+def approved_free(*keys: str) -> bool:
+    return any(k and k in APPROVED_FREE for k in keys)
+
+
 MAGAZINE_CATEGORIES = frozenset({"280", "64488"})
 
 #: Package used when repairing a listing that has none, by category.
@@ -96,7 +108,8 @@ def package_ok(package: dict[str, Any] | None) -> bool:
 
 def problems(category_id: str, fulfillment_policy_id: str, package: dict | None,
              free_ids: set[str], graded: bool = False,
-             envelope_ids: set[str] | None = None) -> list[str]:
+             envelope_ids: set[str] | None = None,
+             allow_free: bool = False) -> list[str]:
     """What is wrong with this listing's shipping, if anything."""
     out = []
     is_card = str(category_id) in CARD_CATEGORIES
@@ -108,7 +121,7 @@ def problems(category_id: str, fulfillment_policy_id: str, package: dict | None,
         if not package_ok(package):
             out.append("no package weight/size (eBay would default the label to 1 oz, 1x1x1)")
         return out
-    if not is_card and fulfillment_policy_id in free_ids:
+    if not is_card and not allow_free and fulfillment_policy_id in free_ids:
         out.append("non-card item on a free or flat-rate shipping policy (must be calculated USPS)")
     if not is_card and not package_ok(package):
         out.append("no package weight/size (eBay would default the label to 1 oz, 1x1x1)")
@@ -137,6 +150,7 @@ def check_offer(client: EbayClient, offer: dict[str, Any], free_ids: set[str],
         free_ids,
         graded=is_graded(category, item.get("condition", "")),
         envelope_ids=envelope_ids,
+        allow_free=approved_free(offer.get("sku", ""), offer.get("listingId", "")),
     )
 
 

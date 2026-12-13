@@ -973,6 +973,7 @@ def cmd_shipping_audit(args: argparse.Namespace) -> int:
         wrong = shipping_guard.problems(
             item["categoryId"], item["shippingPolicyId"], item["package"], free_ids,
             graded=graded, envelope_ids=envelope_ids,
+            allow_free=shipping_guard.approved_free(item.get("sku") or "", entry["itemId"]),
         )
         if wrong:
             bad.append((entry, item, wrong))

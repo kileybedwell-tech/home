@@ -79,6 +79,10 @@
     forms, raw API calls) without setting both. After any batch, run
     `python -m ebay shipping-audit` (add `--fix` to repair); it checks every
     active listing on the account, however it was made.
+    The one exception: a listing Kiley explicitly approves for free shipping
+    goes in `APPROVED_FREE` in `ebay/shipping_guard.py` (by SKU or item id),
+    still with a real package. First case: the 1939 Lenin album at $300
+    (Dec 13 2026, "Yes, free shipping"). Never add one on your own.
   - **Graded cards (PSA/BGS/CGC/SGC slabs) never ship free or by envelope**
     (Kiley, Dec 5 2026: "it's a graded card so obviously cant fit in a
     standard envelope"). The card free-shipping exception covers raw cards

@@ -1,11 +1,11 @@
 {
  "sku": "BOOK-LENIN-1939-OGIZ-ENGLISH",
  "title": "Lenin V.I. Ulyanov 1939 OGIZ Moscow English Album Telingater Soviet Photo Book",
- "price": "149.99",
+ "price": "300.00",
  "category_id": "29223",
  "condition": "USED_ACCEPTABLE",
  "condition_description": "Worn cloth cover; spine and hinges split and repaired with tape at top, middle and bottom; foxing and staining along the gutter; pencil marks on the front board. Plates present as shown. See all photos.",
- "description": "LENIN (V.I. Ulyanov). OGIZ State Publishing House of Political Literature, Moscow, 1939. English-language edition. Oversize album designed by S. Telingater, compiled from material in the Central Lenin Museum, Moscow.\n\nPlates shown include a facsimile of Lenin's manuscript resolution on the armed uprising (October 23, 1917), the cover of \"Can the Bolsheviks Retain State Power?\", the color \"Ring of Fire\" 1918 map, Lenin's Party membership card, and an embroidered towel, among many photographs.\n\nCondition: worn cloth cover with gilt title; the spine and hinges are split and have been repaired with tape at the top, middle and bottom; foxing and staining along the gutter; pencil marks on the front board. Please see all photos.\n\nShips well packed via USPS Ground Advantage, buyer-paid calculated shipping. No returns.",
+ "description": "LENIN (V.I. Ulyanov). OGIZ State Publishing House of Political Literature, Moscow, 1939. English-language edition. Oversize album designed by S. Telingater, compiled from material in the Central Lenin Museum, Moscow.\n\nPlates shown include a facsimile of Lenin's manuscript resolution on the armed uprising (October 23, 1917), the cover of \"Can the Bolsheviks Retain State Power?\", the color \"Ring of Fire\" 1918 map, Lenin's Party membership card, and an embroidered towel, among many photographs.\n\nCondition: worn cloth cover with gilt title; the spine and hinges are split and have been repaired with tape at the top, middle and bottom; foxing and staining along the gutter; pencil marks on the front board. Please see all photos.\n\nFree shipping: ships well packed via USPS Ground Advantage. No returns.",
  "aspects": {
   "Author": [
    "V.I. Lenin"
@@ -29,8 +29,7 @@
    "Hardcover"
   ],
   "Topic": [
-   "Soviet Union",
-   "History"
+   "Soviet Union"
   ],
   "Illustrator": [
    "S. Telingater"
@@ -40,9 +39,9 @@
   ]
  },
  "package": {
-  "weight_oz": 80,
+  "weight_lb": 10,
   "length_in": 16,
   "width_in": 13,
-  "height_in": 3
+  "height_in": 4
  }
 }
