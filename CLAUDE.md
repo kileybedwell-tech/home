@@ -350,6 +350,8 @@
   after reading the refusal and confirming the comps. And price every INSERT
   against sold comps, not just parallels: an unfamiliar insert name (Prizmania,
   Color Blast, Kaboom, Manga, Downtown, case hit, SSP) can be worth $100+.
+  For 2026 Prizm baseball, read `notes/2026-prizm-baseball-case-hits.md`
+  first: it shows how to recognise Prizmania, Color Blast and Manga.
 
   **`create` and `publish` both run a price check by themselves.** They
   compare the price against comparable *active* listings via the Browse API
