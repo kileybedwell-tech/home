@@ -14432,7 +14432,7 @@
   {
     "id": "1114",
     "description": "2026 Panini Prizm #290 Dennis Eckersley Oakland Athletics Hall of Fame Card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-PRIZM-ECKERSLEY-290",
     "ebay_item_id": "880221490067",
@@ -14440,7 +14440,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-20T02:57:48+00:00",
-    "updated": "2026-12-20T02:57:49+00:00"
+    "updated": "2026-12-20T03:13:54+00:00"
   },
   {
     "id": "1115",
@@ -14484,7 +14484,7 @@
   {
     "id": "1118",
     "description": "2026 Panini Prizm #290 Dennis Eckersley Green Ice Prizm Oakland Athletics",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-PRIZM-ECKERSLEY-290-GREEN-ICE",
     "ebay_item_id": "880221514557",
@@ -14492,7 +14492,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-20T03:10:08+00:00",
-    "updated": "2026-12-20T03:10:08+00:00"
+    "updated": "2026-12-20T03:13:54+00:00"
   },
   {
     "id": "1119",
@@ -14532,5 +14532,18 @@
     "mercari_url": "",
     "added": "2026-12-20T03:10:31+00:00",
     "updated": "2026-12-20T03:10:31+00:00"
+  },
+  {
+    "id": "1122",
+    "description": "Dennis Eckersley 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-DENNIS-ECKERSLEY-2",
+    "ebay_item_id": "880221517825",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-20T03:13:54+00:00",
+    "updated": "2026-12-20T03:13:54+00:00"
   }
 ]
