@@ -343,6 +343,14 @@
     Mercari URL. When something goes up on both sites, make sure its
     backlog entry has both.
 
+  **Never pass `--yes-price` by default** (2026-12-20). A session put it on
+  every card in a long batch of 2026 Prizm, so the price check never ran, and a
+  2026 Prizm **Prizmania** #1 Eli Willits - a case-hit insert (~$159 raw;
+  other Prizmanias $175-280) - went up at $2.25 and sold in minutes. Use it only
+  after reading the refusal and confirming the comps. And price every INSERT
+  against sold comps, not just parallels: an unfamiliar insert name (Prizmania,
+  Color Blast, Kaboom, Manga, Downtown, case hit, SSP) can be worth $100+.
+
   **`create` and `publish` both run a price check by themselves.** They
   compare the price against comparable *active* listings via the Browse API
   and refuse to put anything live that is priced below every comparable
