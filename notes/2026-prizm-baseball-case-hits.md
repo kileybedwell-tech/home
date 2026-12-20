@@ -19,6 +19,18 @@ All three come about one per case or rarer: 12-box hobby cases, with SSP or
 Willits matters on his own: Washington's top pick, with a "#1 Pick" tag in
 listings. His numbered base parallels (/49, /149, /25) already ask $10 to $30.
 
+## Willits Prizmania #1: sold-price research (2026-12-20)
+
+- No confirmed individual sale of the Willits Prizmania turned up. Web
+  search snippets show nothing, and SportsCardsPro and Cardindex are blocked
+  from cloud sessions (open them on the Mac).
+- Cardindex market value: about **$108 raw**, with $159 shown beside it on
+  the same page. It's unclear which figure is the raw value.
+- Closest real sales: Bobby Witt Jr. Prizmania #7 sold for **$167.50,
+  $177.50 and $329.99** (SportsCardsPro). Willits ranks below Witt, so a fair
+  raw sale is roughly **$100-$175**.
+- Live asks: $90 to $405 across 7 copies. One eBay.ca copy asks C$784.
+
 ## Inserts already listed at $2.25 that ARE common (checked 2026-12-20)
 
 Fireworks, Global Reach, Prizm Throwback, and the base Ice / Green Ice /
