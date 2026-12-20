@@ -14107,7 +14107,7 @@
   {
     "id": "1089",
     "description": "2026 Prizm Throwback #27 Travis Bazzana RC Orange Ice 284/399",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-PRIZM-BAZZANA-27-ORANGE-ICE-399",
     "ebay_item_id": "880221345880",
@@ -14115,7 +14115,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-20T01:25:54+00:00",
-    "updated": "2026-12-20T01:25:54+00:00"
+    "updated": "2026-12-20T03:42:28+00:00"
   },
   {
     "id": "1090",
@@ -14380,7 +14380,7 @@
   {
     "id": "1110",
     "description": "2026 Panini Prizm #98 Jackson Chourio Milwaukee Brewers Baseball Card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-PRIZM-CHOURIO-98",
     "ebay_item_id": "880221471475",
@@ -14388,7 +14388,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-20T02:37:39+00:00",
-    "updated": "2026-12-20T02:37:39+00:00"
+    "updated": "2026-12-20T03:42:43+00:00"
   },
   {
     "id": "1111",
@@ -14549,7 +14549,7 @@
   {
     "id": "1123",
     "description": "2026 Panini Prizm Global Reach #9 Jackson Chourio Ice Prizm Brewers Venezuela",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-PRIZM-GR-CHOURIO-9-ICE",
     "ebay_item_id": "880221522815",
@@ -14557,7 +14557,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-20T03:20:36+00:00",
-    "updated": "2026-12-20T03:20:36+00:00"
+    "updated": "2026-12-20T03:42:43+00:00"
   },
   {
     "id": "1124",
@@ -14614,7 +14614,7 @@
   {
     "id": "1128",
     "description": "2026 Panini Prizm #72 Travis Bazzana Rookie RC Green Ice Prizm Guardians",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-PRIZM-BAZZANA-72-GREEN-ICE",
     "ebay_item_id": "880221553513",
@@ -14622,7 +14622,7 @@
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-20T03:34:37+00:00",
-    "updated": "2026-12-20T03:34:38+00:00"
+    "updated": "2026-12-20T03:42:28+00:00"
   },
   {
     "id": "1129",
@@ -14662,5 +14662,31 @@
     "mercari_url": "",
     "added": "2026-12-20T03:35:17+00:00",
     "updated": "2026-12-20T03:35:17+00:00"
+  },
+  {
+    "id": "1132",
+    "description": "Travis Bazzana 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-TRAVIS-BAZZANA-2",
+    "ebay_item_id": "880221564055",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-20T03:42:28+00:00",
+    "updated": "2026-12-20T03:42:28+00:00"
+  },
+  {
+    "id": "1133",
+    "description": "Jackson Chourio 2-card lot",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-JACKSON-CHOURIO-2",
+    "ebay_item_id": "880221564707",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-20T03:42:43+00:00",
+    "updated": "2026-12-20T03:42:43+00:00"
   }
 ]
