@@ -15338,5 +15338,70 @@
     "mercari_url": "",
     "added": "2026-12-30T05:19:19+00:00",
     "updated": "2026-12-30T05:19:19+00:00"
+  },
+  {
+    "id": "1184",
+    "description": "2021 Topps Series 1 #206 Wade Davis",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S1-206-DAVIS",
+    "ebay_item_id": "880247437695",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:26:45+00:00",
+    "updated": "2026-12-30T05:26:45+00:00"
+  },
+  {
+    "id": "1185",
+    "description": "2021 Topps Series 1 #208 Griffin Canning",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S1-208-CANNING",
+    "ebay_item_id": "880247438132",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:26:45+00:00",
+    "updated": "2026-12-30T05:26:45+00:00"
+  },
+  {
+    "id": "1186",
+    "description": "2021 Topps Series 1 #216 Adam Frazier",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S1-216-FRAZIER",
+    "ebay_item_id": "880247438619",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:26:45+00:00",
+    "updated": "2026-12-30T05:26:45+00:00"
+  },
+  {
+    "id": "1187",
+    "description": "2021 Topps Series 1 #218 Matt Olson",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S1-218-OLSON",
+    "ebay_item_id": "880247438930",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:26:46+00:00",
+    "updated": "2026-12-30T05:26:46+00:00"
+  },
+  {
+    "id": "1188",
+    "description": "2021 Topps Series 1 #222 Tampa Bay Rays team",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S1-222-RAYS",
+    "ebay_item_id": "880247439054",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:26:46+00:00",
+    "updated": "2026-12-30T05:26:46+00:00"
   }
 ]
