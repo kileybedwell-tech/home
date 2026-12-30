@@ -15208,5 +15208,70 @@
     "mercari_url": "",
     "added": "2026-12-30T05:02:42+00:00",
     "updated": "2026-12-30T05:02:42+00:00"
+  },
+  {
+    "id": "1174",
+    "description": "2021 Topps Series 2 #554 Adam Eaton Chicago White Sox Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S2-554-EATON",
+    "ebay_item_id": "880247407069",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:12:52+00:00",
+    "updated": "2026-12-30T05:12:52+00:00"
+  },
+  {
+    "id": "1175",
+    "description": "2026 Topps Series 1 #185 Tomoyuki Sugano Baltimore Orioles Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2026-TOPPS-S1-185-SUGANO",
+    "ebay_item_id": "880247407563",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:13:00+00:00",
+    "updated": "2026-12-30T05:13:00+00:00"
+  },
+  {
+    "id": "1176",
+    "description": "2026 Topps Series 1 #17 Nick Castellanos Philadelphia Phillies Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2026-TOPPS-S1-17-CASTELLANOS",
+    "ebay_item_id": "880247407685",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:13:10+00:00",
+    "updated": "2026-12-30T05:13:10+00:00"
+  },
+  {
+    "id": "1177",
+    "description": "2026 Topps Series 1 #18 Ryan Ritter Rookie RC Colorado Rockies Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2026-TOPPS-S1-18-RITTER",
+    "ebay_item_id": "880247407836",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:13:17+00:00",
+    "updated": "2026-12-30T05:13:17+00:00"
+  },
+  {
+    "id": "1178",
+    "description": "2026 Topps Series 1 ProFiles by Ken Griffey Jr #TP-15 James Wood Nationals",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2026-TOPPS-S1-TP15-WOOD",
+    "ebay_item_id": "880247407958",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-30T05:13:25+00:00",
+    "updated": "2026-12-30T05:13:25+00:00"
   }
 ]
