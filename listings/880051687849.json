@@ -14,8 +14,8 @@
   "conditionDescription": "",
   "startTime": "2026-10-26T01:56:14.000Z",
   "endTime": "2026-10-28T01:08:55.000Z",
-  "shippingProfileId": "253001610026",
-  "returnProfileId": "253125003026",
+  "shippingProfileId": "",
+  "returnProfileId": "",
   "pictureUrls": [
     "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/UHwAAeSwrolq3rLz/$_1.JPG?set_id=8800005007",
     "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/KBMAAeSwOE5q3rL0/$_1.JPG?set_id=8800005007"
@@ -24,5 +24,5 @@
   "descriptionText": "2023 Bowman University Chrome #90 Dajuan Harris Jr., Kansas Jayhawks point guard - 1st Bowman card. Starting point guard for the 2021-22 national champions.\n\nShips in an eBay Standard Envelope.",
   "descriptionHtml": "2023 Bowman University Chrome #90 Dajuan Harris Jr., Kansas Jayhawks point guard - 1st Bowman card. Starting point guard for the 2021-22 national champions.\n\nShips in an eBay Standard Envelope.",
   "firstArchived": "2026-10-28T21:28:12Z",
-  "lastSeen": "2026-12-21T06:28:41Z"
+  "lastSeen": "2026-12-30T04:39:43Z"
 }
