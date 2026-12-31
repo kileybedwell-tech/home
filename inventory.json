@@ -15988,5 +15988,70 @@
     "mercari_url": "",
     "added": "2026-12-31T04:56:34+00:00",
     "updated": "2026-12-31T04:56:34+00:00"
+  },
+  {
+    "id": "1234",
+    "description": "1988 Score #303 Wally Backman New York Mets Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-1988-SCORE-303-BACKMAN",
+    "ebay_item_id": "880249993556",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T05:02:41+00:00",
+    "updated": "2026-12-31T05:02:41+00:00"
+  },
+  {
+    "id": "1235",
+    "description": "2021 Topps Update #US324 Ronald Torreyes Philadelphia Phillies Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-UPD-US324-TORREYES",
+    "ebay_item_id": "880249993952",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T05:02:52+00:00",
+    "updated": "2026-12-31T05:02:52+00:00"
+  },
+  {
+    "id": "1236",
+    "description": "2021 Topps Update #US134 Charlie Morton Atlanta Braves Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-UPD-US134-MORTON",
+    "ebay_item_id": "880249994153",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T05:03:02+00:00",
+    "updated": "2026-12-31T05:03:02+00:00"
+  },
+  {
+    "id": "1237",
+    "description": "2021 Topps Series 1 #202 Howie Kendrick Washington Nationals Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S1-202-KENDRICK",
+    "ebay_item_id": "880249994297",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T05:03:11+00:00",
+    "updated": "2026-12-31T05:03:12+00:00"
+  },
+  {
+    "id": "1238",
+    "description": "2021 Panini Mosaic #259 Luis Patino Tampa Bay Rays RC Rookie Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-MOSAIC-259-PATINO",
+    "ebay_item_id": "880249994425",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T05:03:21+00:00",
+    "updated": "2026-12-31T05:03:21+00:00"
   }
 ]
