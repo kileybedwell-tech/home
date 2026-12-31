@@ -15533,5 +15533,70 @@
     "mercari_url": "",
     "added": "2026-12-30T05:42:08+00:00",
     "updated": "2026-12-30T05:42:08+00:00"
+  },
+  {
+    "id": "1199",
+    "description": "2021 Topps Update #US234 Carlos Hernandez Kansas City Royals RC Rookie Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-UPD-US234-CHERNANDEZ",
+    "ebay_item_id": "880249877431",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T04:06:56+00:00",
+    "updated": "2026-12-31T04:06:56+00:00"
+  },
+  {
+    "id": "1200",
+    "description": "2021 Topps Update #US274 Tyler Ivey Houston Astros RC Rookie Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-UPD-US274-IVEY",
+    "ebay_item_id": "880249877486",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T04:07:06+00:00",
+    "updated": "2026-12-31T04:07:06+00:00"
+  },
+  {
+    "id": "1201",
+    "description": "2021 Topps Update #US72 Aledmys Diaz Houston Astros Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-UPD-US72-DIAZ",
+    "ebay_item_id": "880249877782",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T04:07:17+00:00",
+    "updated": "2026-12-31T04:07:17+00:00"
+  },
+  {
+    "id": "1202",
+    "description": "2021 Topps Update #US86 Adam Frazier Pittsburgh Pirates Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-UPD-US86-FRAZIER",
+    "ebay_item_id": "880249877847",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T04:07:29+00:00",
+    "updated": "2026-12-31T04:07:30+00:00"
+  },
+  {
+    "id": "1203",
+    "description": "2021 Topps Series 1 #248 Francisco Mejia San Diego Padres Baseball Card",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-2021-TOPPS-S1-248-FMEJIA",
+    "ebay_item_id": "880249877973",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2026-12-31T04:07:45+00:00",
+    "updated": "2026-12-31T04:07:45+00:00"
   }
 ]
