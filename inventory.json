@@ -10571,15 +10571,15 @@
   {
     "id": "817",
     "description": "2024 Topps 89B-81 Ozzie Smith insert",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2024-TOPPS-89B-81-OZZIE",
     "ebay_item_id": "880164017398",
-    "notes": "",
+    "notes": "Combined into lot 880255765048",
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-11-30T03:28:47+00:00",
-    "updated": "2026-11-30T03:28:47+00:00"
+    "updated": "2027-01-02T04:29:16+00:00"
   },
   {
     "id": "818",
@@ -14861,15 +14861,15 @@
   {
     "id": "1147",
     "description": "2026 Panini Prizm #179 Ozzie Smith St. Louis Cardinals Hall of Fame Card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-2026-PRIZM-OZZIE-179",
     "ebay_item_id": "880221623591",
-    "notes": "",
+    "notes": "Combined into lot 880255765048",
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2026-12-20T04:14:25+00:00",
-    "updated": "2026-12-20T04:14:25+00:00"
+    "updated": "2027-01-02T04:29:17+00:00"
   },
   {
     "id": "1148",
@@ -17721,15 +17721,15 @@
   {
     "id": "1367",
     "description": "1988 Score #12 Ozzie Smith St. Louis Cardinals HOF Baseball Card",
-    "status": "listed",
+    "status": "ended",
     "category": "",
     "sku": "CARD-1988-SCORE-12-OZZIE",
     "ebay_item_id": "880255724170",
-    "notes": "",
+    "notes": "Combined into lot 880255765048",
     "mercari": "unlisted",
     "mercari_url": "",
     "added": "2027-01-02T04:13:27+00:00",
-    "updated": "2027-01-02T04:13:27+00:00"
+    "updated": "2027-01-02T04:29:15+00:00"
   },
   {
     "id": "1368",
@@ -17743,5 +17743,18 @@
     "mercari_url": "",
     "added": "2027-01-02T04:13:35+00:00",
     "updated": "2027-01-02T04:13:35+00:00"
+  },
+  {
+    "id": "1369",
+    "description": "Ozzie Smith 3 card lot: 1988 Score #12, 2024 Topps 89B-81, 2026 Prizm #179",
+    "status": "listed",
+    "category": "",
+    "sku": "CARD-LOT-OZZIE-SMITH-3",
+    "ebay_item_id": "880255765048",
+    "notes": "",
+    "mercari": "unlisted",
+    "mercari_url": "",
+    "added": "2027-01-02T04:29:17+00:00",
+    "updated": "2027-01-02T04:29:17+00:00"
   }
 ]
