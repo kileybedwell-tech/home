@@ -204,6 +204,14 @@
     the copy or cheap the comps; a reading copy goes at $2.25, not lower.
     Same minimum for trading cards (Kiley, Nov 18 2026: "All cards should
     have that minimum too").
+  - **Raw cards under $20 ship FREE** (Kiley, Jan 1 2027: "I told you that
+    minimum for every card is $2.25. And for those cards under $20 should
+    be free shipping"). Use `--fulfillment-policy 253001610026` (Trading
+    Cards Free Shipping, eBay Standard Envelope) on every raw card priced
+    under $20, never the buyer-paid calculated envelope 253183105026 - a
+    whole session of cards went up on that one and Kiley had to ask why
+    buyers were paying shipping. $20 and up: ask. Graded slabs never ship
+    free (see above).
   - **Look it up, don't hedge** (Kiley, Nov 11 2026: "Why can't you figure
     out the year? I guarantee I can image search it"). When a year, issue
     date, creator or printing isn't on the item, run WebSearch (MI6,
